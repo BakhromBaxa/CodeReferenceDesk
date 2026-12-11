@@ -1,0 +1,13 @@
+Code Reference Desk interface assets
+
+workstation.webp — original illustration generated for this project with the built-in image generation tool.
+Art direction: Website hero illustration, panoramic cinematic 2.8:1 landscape banner. An editorial three-dimensional miniature still life, carefully art directed for a sophisticated programming reference library. Place ALL the physical objects in the RIGHT 54 percent. The left 45 percent is nearly empty very dark forest green negative space (#102521), for later HTML headline overlay. On the right: one beautiful chunky 1980s personal computer with an ivory worn plastic CRT shell, black glass with green phosphor cursor >_ and three short faint code-like lines; matching small mechanical keyboard sitting at a natural angle in front; an orange coiled data cable, two understated dark technical reference books, one burnt-orange floppy disk. Quiet sage-green perspective drafting grid under objects and subtle film grain on a matte deep forest green studio sweep. Side-lit with warm directional amber light from upper left, tactile surfaces, cinematic baked ambient shadows; isometric three-quarter view, meticulously modeled soft bevels, premium editorial art, retrofuturism grounded in industrial design. Objects grouped tightly with clear negative margin on right and at top and bottom. No labels, captions, titles, legible words, logos, frame or watermark.
+
+Language icons — Devicon contributors, revision 32fe1d3b3f36ad11f90ab94f7db59738139c2bf6.
+https://github.com/devicons/devicon
+See notices/devicon-LICENSE.txt. The language marks belong to their respective owners.
+
+DM Sans and Instrument Serif — Google Fonts / font authors.
+https://github.com/google/fonts/tree/main/ofl/dmsans
+https://github.com/google/fonts/tree/main/ofl/instrumentserif
+See notices/DM-Sans-OFL.txt and notices/Instrument-Serif-OFL.txt.

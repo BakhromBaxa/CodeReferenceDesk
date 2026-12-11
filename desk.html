@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f4ed">
+  <title>Code Reference Desk</title>
+  <link rel="stylesheet" href="/ui/desk.css">
+  <script src="/ui/desk.js" defer></script>
+</head>
+<body>
+  <a href="#question" class="skip">Skip to question</a>
+  <header class="mast">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Code Reference Desk home"><span class="terminal" aria-hidden="true">›<i>_</i></span><span>Code Reference Desk</span></a>
+      <div class="nav-links"><a href="#workspace">Workspace</a><a href="#collections">Collections</a></div>
+      <span class="health" id="health"><i></i><span>Connecting</span></span>
+    </nav>
+  </header>
+  <main class="wrap" id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-art" aria-hidden="true"><img src="/ui/workstation.webp" alt="" fetchpriority="high"></div>
+      <div class="hero-copy">
+        <h1 id="hero-title">Ask the<br><em>reference desk.</em></h1>
+        <p>Explore programming questions across six languages, with sources you can open and read.</p>
+        <div class="counts" id="counts" aria-label="Index totals"></div>
+      </div>
+    </section>
+
+    <div class="desk-grid">
+      <section class="panel workspace" id="workspace" aria-labelledby="ask-title">
+        <div class="section-heading"><span class="section-icon prompt-icon" aria-hidden="true">›_</span><h2 id="ask-title">Ask about Python</h2></div>
+        <form id="form">
+          <div class="input-box">
+            <textarea id="question" aria-labelledby="ask-title" placeholder="What is pandas?" rows="3" maxlength="1000" required></textarea>
+            <div class="input-actions"><span class="key-hint"><kbd>↵</kbd> Enter to send</span><button class="send" id="send" type="submit"><span id="send-label">Ask question</span><span class="send-arrow" aria-hidden="true">↗</span></button></div>
+          </div>
+          <label class="follow" id="followBox" hidden><input type="checkbox" id="follow"> Use my previous question as context</label>
+        </form>
+        <div class="suggestions"><h3>Try a question</h3><div id="samples" class="samples"></div></div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="panel library" id="collections" aria-labelledby="library-title">
+        <div class="section-heading"><span class="section-icon books-icon" aria-hidden="true"><b></b><b></b><b></b></span><h2 id="library-title">Language collections</h2></div>
+        <fieldset class="languages" id="languages"><legend class="sr-only">Choose the language for your question</legend></fieldset>
+      </section>
+    </div>
+    <section id="answers" aria-labelledby="answer-title" hidden>
+      <header class="answers-heading"><h2 id="answer-title">Conversation</h2><button id="reset" type="button" class="plain">Clear conversation</button></header>
+      <div id="history"></div>
+    </section>
+    <footer class="page-foot"><span><i aria-hidden="true">›_</i> Code Reference Desk</span><span>Local model <b>·</b> Qwen2.5-1.5B-Instruct</span></footer>
+  </main>
+</body></html>

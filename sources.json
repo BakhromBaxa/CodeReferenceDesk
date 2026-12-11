@@ -1,0 +1,3501 @@
+[
+  {
+    "language": "C++",
+    "file": "cpp/vector.md",
+    "format": "markdown",
+    "title": "std::vector",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/vector-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/vector-class?view=msvc-170&accept=text/markdown",
+    "sha256": "192302569b7463889f21301bdc8dac9fe4f7148257ade8abdf49857eaeaff3eb"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/deque.md",
+    "format": "markdown",
+    "title": "std::deque",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/deque-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/deque-class?view=msvc-170&accept=text/markdown",
+    "sha256": "3328134f0d90a7461cf5c5823e7dae6fe9b4f99564443f44763f420dd18a3a40"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/list.md",
+    "format": "markdown",
+    "title": "std::list",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/list-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/list-class?view=msvc-170&accept=text/markdown",
+    "sha256": "d05bdc9ada09d1f4b5cfcb788855f1baeeea0b649d56e2acb785544df1417778"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/forward-list.md",
+    "format": "markdown",
+    "title": "std::forward_list",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/forward-list-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/forward-list-class?view=msvc-170&accept=text/markdown",
+    "sha256": "714705c6f3d5560b7641942e737067b73335a65eab111a366c29846c6622165c"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/map.md",
+    "format": "markdown",
+    "title": "std::map",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/map-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/map-class?view=msvc-170&accept=text/markdown",
+    "sha256": "60caa7bb3840cb502b0a80a7f6859de52cd1b7f7cc099bd69f904b0777389884"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/multimap.md",
+    "format": "markdown",
+    "title": "std::multimap",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/multimap-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/multimap-class?view=msvc-170&accept=text/markdown",
+    "sha256": "b9caaaaafff71f453e788ffc1c1709de44ecb9f5553b85942bb3d784363643ef"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/unordered-map.md",
+    "format": "markdown",
+    "title": "std::unordered_map",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/unordered-map-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/unordered-map-class?view=msvc-170&accept=text/markdown",
+    "sha256": "2cd49f70e01da247e99120fe8bd9223a86e604c31d4776e9ce9ec0a7f7df4e6c"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/set.md",
+    "format": "markdown",
+    "title": "std::set",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/set-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/set-class?view=msvc-170&accept=text/markdown",
+    "sha256": "f6e95a491110f6a630d6e0edb75f4c4af522ef8b7cecba6943a17041d2a9982c"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/unordered-set.md",
+    "format": "markdown",
+    "title": "std::unordered_set",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/unordered-set-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/unordered-set-class?view=msvc-170&accept=text/markdown",
+    "sha256": "70b1c5aa3d124bc1c8b1da563abbc848860947ab168e320aa32e1dcf166aeea6"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/queue.md",
+    "format": "markdown",
+    "title": "std::queue",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/queue-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/queue-class?view=msvc-170&accept=text/markdown",
+    "sha256": "04ce61101699a8f689759a2e9d1a56de7091b1b7754535706c63156f4f6f514b"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/stack.md",
+    "format": "markdown",
+    "title": "std::stack",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/stack-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/stack-class?view=msvc-170&accept=text/markdown",
+    "sha256": "3ac8d3b123edbda6afc14e12535a62285dd7aed856e470ff26323a25334cc19c"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/priority-queue.md",
+    "format": "markdown",
+    "title": "std::priority_queue",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/priority-queue-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/priority-queue-class?view=msvc-170&accept=text/markdown",
+    "sha256": "886b3c47ad1ce5c32db4cebe7b8827247a75e968ef2d751dfbacd192b3ec8d9d"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/tuple.md",
+    "format": "markdown",
+    "title": "std::tuple",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/tuple-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/tuple-class?view=msvc-170&accept=text/markdown",
+    "sha256": "72e836c391d0bc97c62f3b62a089f63ee5f54a657a9ff891415d04229c7a0687"
+  },
+  {
+    "language": "C++",
+    "file": "cpp/bitset.md",
+    "format": "markdown",
+    "title": "std::bitset",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/bitset-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/bitset-class?view=msvc-170&accept=text/markdown",
+    "sha256": "7d19b3ac5854060c1a27f27b9fb7e6f0c85d500226a8dbfe95d673aac883dc9d"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/arrays.md",
+    "format": "markdown",
+    "title": "arrays",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/arrays.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/arrays.md",
+    "sha256": "85873e8a29fe99fe2176507c780760ce17b24760ee875b820f3e937a4584b899"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/bool.md",
+    "format": "markdown",
+    "title": "bool",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/bool.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/bool.md",
+    "sha256": "b79590132eb294a7118f62d508f8794233312a9efa57054f01d8089773fe4215"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/built-in-types.md",
+    "format": "markdown",
+    "title": "built in types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/built-in-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/built-in-types.md",
+    "sha256": "d4e7ffd8e02ade8cf7a6ba67ccedfa4e53c1163f097ea8fffe442f0f9eeb16e1"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/char.md",
+    "format": "markdown",
+    "title": "char",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/char.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/char.md",
+    "sha256": "df2167a9e62d6089e4afaa1c7af510d29e5aaffc45bbd5453c7b3f945181612c"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/collections.md",
+    "format": "markdown",
+    "title": "collections",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/collections.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/collections.md",
+    "sha256": "d938674592763a2a044953242ec81933c0170f1d6bae3802d45d857fc8593c5d"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/default-values.md",
+    "format": "markdown",
+    "title": "default values",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/default-values.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/default-values.md",
+    "sha256": "dd0bb3b2514f16819a34973b91a78e81de9746081f42b277721021594109cc64"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/enum.md",
+    "format": "markdown",
+    "title": "enum",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/enum.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/enum.md",
+    "sha256": "5d9b0282098f439884a26f69c8fc9163a48cf4b55ab9734d79594748b96fc7d1"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/floating-point-numeric-types.md",
+    "format": "markdown",
+    "title": "floating point numeric types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/floating-point-numeric-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/floating-point-numeric-types.md",
+    "sha256": "175fca635e3b5160b4ee274a7ed355e74eb0b3ce95fa2961f036fd396215fa1f"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/integral-numeric-types.md",
+    "format": "markdown",
+    "title": "integral numeric types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/integral-numeric-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/integral-numeric-types.md",
+    "sha256": "00e8c2d0f6b1eab87678e1da1417d24d8f2a1b1076fa5808f96db081bdc0b282"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/nullable-reference-types.md",
+    "format": "markdown",
+    "title": "nullable reference types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/nullable-reference-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/nullable-reference-types.md",
+    "sha256": "5cb40828cb273f4e1bac61cd827ff962e9ae95feb0251fce49b359607d298a9b"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/nullable-value-types.md",
+    "format": "markdown",
+    "title": "nullable value types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/nullable-value-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/nullable-value-types.md",
+    "sha256": "43546ed12d936424649791ddfccd43484f6e853319c5bfe28662d6a01ff223af"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/numeric-conversions.md",
+    "format": "markdown",
+    "title": "numeric conversions",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/numeric-conversions.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/numeric-conversions.md",
+    "sha256": "857436efb8e23680bad32f2b7a37a4b05ea85fe93669e738897530beb17d7e3b"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/record.md",
+    "format": "markdown",
+    "title": "record",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/record.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/record.md",
+    "sha256": "9e65601b3f1388d211ae5297cc0d0170feeb3f89618135f062def3697c04210d"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/ref-struct.md",
+    "format": "markdown",
+    "title": "ref struct",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/ref-struct.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/ref-struct.md",
+    "sha256": "1d2c268b3bba8180d2b13d3374fe81d14b01a3f0ca12236405c84a54356fc281"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/reference-types.md",
+    "format": "markdown",
+    "title": "reference types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/reference-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/reference-types.md",
+    "sha256": "c8dfc045799d4b6ffdbe78fc82df71e990cfd9d624e563faf31158f4a436ef16"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/string-operations.md",
+    "format": "markdown",
+    "title": "string operations",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/string-operations.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/string-operations.md",
+    "sha256": "a51615ba0811b246ca59137d45861baa3c7340062a8cb3b36315a1605fc6ab9f"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/struct.md",
+    "format": "markdown",
+    "title": "struct",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/struct.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/struct.md",
+    "sha256": "b2281eb170604925a0ce0b4a85a393b47c4b6d467e602b6866940e1a49e865ca"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/value-tuples.md",
+    "format": "markdown",
+    "title": "value tuples",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/value-tuples.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/value-tuples.md",
+    "sha256": "d6147bde233b42286f8c7a4766db26e0577adfee4f3ac257764cecfb29b3f9ab"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/value-types.md",
+    "format": "markdown",
+    "title": "value types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/value-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/value-types.md",
+    "sha256": "d76c7f8e21674a72c2b2ad311dfa6808bb343ad177c266ed70812c02019da042"
+  },
+  {
+    "language": "C#",
+    "file": "csharp/void.md",
+    "format": "markdown",
+    "title": "void",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/void.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/builtin-types/void.md",
+    "sha256": "16d0926949b98fae0d66906fa950cee156eb140018e508ccddcfd88fe4c7f1a3"
+  },
+  {
+    "language": "Java",
+    "file": "java/List.java",
+    "format": "javadoc",
+    "title": "java.util.List",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/List.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/List.java",
+    "sha256": "bc5d882564a59adcadbe39615ba8213f4c33ad88222b8a3c4e7cdf50c62316b6"
+  },
+  {
+    "language": "Java",
+    "file": "java/ArrayList.java",
+    "format": "javadoc",
+    "title": "java.util.ArrayList",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/ArrayList.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/ArrayList.java",
+    "sha256": "c7db659273f9130e08b0d4508c34ff655e157b9ed48cdc7f5f5a2146ebb1c137"
+  },
+  {
+    "language": "Java",
+    "file": "java/LinkedList.java",
+    "format": "javadoc",
+    "title": "java.util.LinkedList",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/LinkedList.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/LinkedList.java",
+    "sha256": "9f6aced35412c469ed49f59e4f201ef9c0eccd06b62bf45fafe87881aef24e20"
+  },
+  {
+    "language": "Java",
+    "file": "java/Set.java",
+    "format": "javadoc",
+    "title": "java.util.Set",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Set.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Set.java",
+    "sha256": "59fde85e92d7c167fe6573a25043c3fbe29eabaefdf84891d32101932f0a0f90"
+  },
+  {
+    "language": "Java",
+    "file": "java/HashSet.java",
+    "format": "javadoc",
+    "title": "java.util.HashSet",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/HashSet.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/HashSet.java",
+    "sha256": "b3fe31cbf8b68eeb1ed15bff4403a75b8014e716ca7c79fc30e1bceaed592956"
+  },
+  {
+    "language": "Java",
+    "file": "java/LinkedHashSet.java",
+    "format": "javadoc",
+    "title": "java.util.LinkedHashSet",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/LinkedHashSet.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/LinkedHashSet.java",
+    "sha256": "b77ee44b6711856d53943a6b34abd92269aadf3ee7b7267079c9a56cb51212c6"
+  },
+  {
+    "language": "Java",
+    "file": "java/TreeSet.java",
+    "format": "javadoc",
+    "title": "java.util.TreeSet",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/TreeSet.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/TreeSet.java",
+    "sha256": "e40f028679f474ed2399425474b5c68cbef96db851d1e8c0c8865108f3f5af75"
+  },
+  {
+    "language": "Java",
+    "file": "java/Map.java",
+    "format": "javadoc",
+    "title": "java.util.Map",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Map.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Map.java",
+    "sha256": "c2cb6eebb59d81a35a82827d7ad09b633317e5aa9c640b47c3fd5ebd9204c0a6"
+  },
+  {
+    "language": "Java",
+    "file": "java/HashMap.java",
+    "format": "javadoc",
+    "title": "java.util.HashMap",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/HashMap.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/HashMap.java",
+    "sha256": "71c8d82247c2736e9fbe3769f366e9bd250bc73ecf390749998e830201aaabf2"
+  },
+  {
+    "language": "Java",
+    "file": "java/LinkedHashMap.java",
+    "format": "javadoc",
+    "title": "java.util.LinkedHashMap",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/LinkedHashMap.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/LinkedHashMap.java",
+    "sha256": "93b36f97d195663c236ed00733a7ca09d0f491bf6ebcd818dbd7bac288805577"
+  },
+  {
+    "language": "Java",
+    "file": "java/TreeMap.java",
+    "format": "javadoc",
+    "title": "java.util.TreeMap",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/TreeMap.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/TreeMap.java",
+    "sha256": "d5ab07e7f2438eae6d0a6a969790a7d4d9d07a20265e797a4a20a1e3bcda913c"
+  },
+  {
+    "language": "Java",
+    "file": "java/Queue.java",
+    "format": "javadoc",
+    "title": "java.util.Queue",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Queue.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Queue.java",
+    "sha256": "2f43b05575ead6fc08ed1109814992c6ec79485b6cd60bb137e467599d610e2a"
+  },
+  {
+    "language": "Java",
+    "file": "java/Deque.java",
+    "format": "javadoc",
+    "title": "java.util.Deque",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Deque.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Deque.java",
+    "sha256": "bec9ede3f85bd462a6649914fe7bfd9a5aafedc0526f50af04cd9beba21e0ed1"
+  },
+  {
+    "language": "Java",
+    "file": "java/ArrayDeque.java",
+    "format": "javadoc",
+    "title": "java.util.ArrayDeque",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/ArrayDeque.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/ArrayDeque.java",
+    "sha256": "9574f633c3dd2002ca2cc29740eae7ffc8c9aede9b9f1ab88578abfe2251140e"
+  },
+  {
+    "language": "Java",
+    "file": "java/PriorityQueue.java",
+    "format": "javadoc",
+    "title": "java.util.PriorityQueue",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/PriorityQueue.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/PriorityQueue.java",
+    "sha256": "92f97c6625f4cd1994765acbd718e8a6f7c7697e5e65974a1d78d5e37e284ca8"
+  },
+  {
+    "language": "Java",
+    "file": "java/Collections.java",
+    "format": "javadoc",
+    "title": "java.util.Collections",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Collections.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Collections.java",
+    "sha256": "35c83972091b2c4f12910d0e7c04f20a69ef39f1f03c5cec9dde5a61fa36fa56"
+  },
+  {
+    "language": "Java",
+    "file": "java/Arrays.java",
+    "format": "javadoc",
+    "title": "java.util.Arrays",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Arrays.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Arrays.java",
+    "sha256": "fb63f716ddcf750357d2c5747896336b45ad343eb4d3c2de329f3212c6bf49ec"
+  },
+  {
+    "language": "Java",
+    "file": "java/Comparator.java",
+    "format": "javadoc",
+    "title": "java.util.Comparator",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Comparator.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Comparator.java",
+    "sha256": "0f05524a130ff2117faf75b173d3562750d08b87b1ecdcbbb58c7682063c658b"
+  },
+  {
+    "language": "Java",
+    "file": "java/Optional.java",
+    "format": "javadoc",
+    "title": "java.util.Optional",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Optional.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Optional.java",
+    "sha256": "dda29b667edee246dc24c3448d59c09f244848a40be8ce40265ba699cf38788d"
+  },
+  {
+    "language": "Java",
+    "file": "java/Iterator.java",
+    "format": "javadoc",
+    "title": "java.util.Iterator",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Iterator.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/Iterator.java",
+    "sha256": "28f0ab0de8727ee357bd00792b6e490103219d177331e262f257ff0098994a7c"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array.md",
+    "format": "markdown",
+    "title": "Array",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/index.md",
+    "sha256": "7c627aaf44cb98df19f0e8ab342d4dfd8f40e7c9496d2ea01794094a868a2af0"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-map.md",
+    "format": "markdown",
+    "title": "Array.prototype.map",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/map/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/map/index.md",
+    "sha256": "e8dea376dcc6d58a535407eda49a01eff274fc0bd7084d455051be0a4160e8b8"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-filter.md",
+    "format": "markdown",
+    "title": "Array.prototype.filter",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/filter/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/filter/index.md",
+    "sha256": "99b3836a88c22971dde23fd0f5bc4e0325299b4a91feed77fdcb78e82031b9ed"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-reduce.md",
+    "format": "markdown",
+    "title": "Array.prototype.reduce",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/reduce/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/reduce/index.md",
+    "sha256": "5957b3677ed04ded4abc08d752f705b031a2298ca45cfe4fd8f3ec8668b98a2e"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-find.md",
+    "format": "markdown",
+    "title": "Array.prototype.find",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/find/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/find/index.md",
+    "sha256": "41f699532653db4d01cc438060f7ab4de680c1f2f6b0374076affc9556e22d0b"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-some.md",
+    "format": "markdown",
+    "title": "Array.prototype.some",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/some/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/some/index.md",
+    "sha256": "f680e1a7a76f7434bf62b8011d8e2a63bc4346106b7042a7ee8b81eb1b52a876"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-every.md",
+    "format": "markdown",
+    "title": "Array.prototype.every",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/every/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/every/index.md",
+    "sha256": "bceace3268c8a662c3adb745c04f098e30ff972cd7c89f7bbd0d7390e71bd3d0"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-slice.md",
+    "format": "markdown",
+    "title": "Array.prototype.slice",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/slice/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/slice/index.md",
+    "sha256": "d746b68fae777ca5ad5585f011f10c59da1fb8433808757fe119df88b73cc5ca"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-splice.md",
+    "format": "markdown",
+    "title": "Array.prototype.splice",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/splice/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/splice/index.md",
+    "sha256": "4e51d87fe96adaecb46fbe58ea3bf62422d9960abe9672b7a9b5d11db43aa91c"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-sort.md",
+    "format": "markdown",
+    "title": "Array.prototype.sort",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/sort/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/sort/index.md",
+    "sha256": "d7289c0eea14843f3cce980a8c006ac9cca4e9727708a19ee902d38a043f6a91"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-flat.md",
+    "format": "markdown",
+    "title": "Array.prototype.flat",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/flat/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/flat/index.md",
+    "sha256": "b1499639dfacf626d8c99f8e20b08f63b9a3a1da133b356ed7b943cabb300901"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-flatmap.md",
+    "format": "markdown",
+    "title": "Array.prototype.flatMap",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/flatmap/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/flatmap/index.md",
+    "sha256": "cc5eaea0a69c4288d5d17e4b5f7ea8237d6b707106cd4494f5adedf2a8bf4f40"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-from.md",
+    "format": "markdown",
+    "title": "Array.from",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/from/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/from/index.md",
+    "sha256": "1d81c18208abe9644a46bbaa1a9e6ca8f95a0ea3c66b14798023a6ce0b875d06"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-isarray.md",
+    "format": "markdown",
+    "title": "Array.isArray",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/isarray/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/isarray/index.md",
+    "sha256": "7cba2c543ec58d26d69de9c45bb1cc4b4cf2a58bda98116a94092e7bf73b5d1a"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/array-includes.md",
+    "format": "markdown",
+    "title": "Array.prototype.includes",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/includes/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/array/includes/index.md",
+    "sha256": "1e84646d7ff9fc701f624286e681301e9dc748aa9845374c7c65416ddcc11c45"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/map.md",
+    "format": "markdown",
+    "title": "Map",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/index.md",
+    "sha256": "92dea7293b57338aaa6e40699eb92884180c59ccaf930fc4a1ff992545d384fe"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/map-get.md",
+    "format": "markdown",
+    "title": "Map.prototype.get",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/get/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/get/index.md",
+    "sha256": "3a7051251ab2dc21b9522cc617d43dc886de574106474322b4de4d9d50a60d53"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/map-set.md",
+    "format": "markdown",
+    "title": "Map.prototype.set",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/set/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/set/index.md",
+    "sha256": "69158f1e4cb1715c6de28bcc64e7b14a1a29708141d7415f1f72402e67ad12c3"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/map-has.md",
+    "format": "markdown",
+    "title": "Map.prototype.has",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/has/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/has/index.md",
+    "sha256": "0035add8b0172aa3bca183c4cfdd8bfc6341552113537fffc70d8136b87c844d"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/map-delete.md",
+    "format": "markdown",
+    "title": "Map.prototype.delete",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/delete/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/delete/index.md",
+    "sha256": "3e9da9cf3a08b8f0d002dbaab90118d0ef2623bd26c57daa6acf5eb77375a79d"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/map-entries.md",
+    "format": "markdown",
+    "title": "Map.prototype.entries",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/entries/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/map/entries/index.md",
+    "sha256": "61af0fdcdbe8c819bcc608cdbd8838011209e74271458899f3d146fbdf9d58ce"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/set.md",
+    "format": "markdown",
+    "title": "Set",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/index.md",
+    "sha256": "d4ebbaf7b678aca5ed855a9cbb4c67d619c7a42960e9a49e2e6cf5d6fad4208d"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/set-add.md",
+    "format": "markdown",
+    "title": "Set.prototype.add",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/add/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/add/index.md",
+    "sha256": "f77dd83bafbae565e26e3c4771ff490d5fb8967f70c78a2729b7adc17908fe64"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/set-has.md",
+    "format": "markdown",
+    "title": "Set.prototype.has",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/has/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/has/index.md",
+    "sha256": "75f6b06643b9d3c90191b214e605c9aa61ced491c3b8d70953669a9628a3bb32"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/set-delete.md",
+    "format": "markdown",
+    "title": "Set.prototype.delete",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/delete/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/delete/index.md",
+    "sha256": "f68463f5bdac585534b9bd4be2566f4c102bdc846396948647ef61533c542c5e"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/set-values.md",
+    "format": "markdown",
+    "title": "Set.prototype.values",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/values/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/set/values/index.md",
+    "sha256": "8aa57f521a2be94e5f8c9df1d87555aa49c4ea57bf81fd07ff5d2bb1f3fb2575"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/object.md",
+    "format": "markdown",
+    "title": "Object",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/index.md",
+    "sha256": "0016e9d4dd091578472bdbc6b7581952147e14a1da63770aa50fe392b71cb09f"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/object-keys.md",
+    "format": "markdown",
+    "title": "Object.keys",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/keys/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/keys/index.md",
+    "sha256": "eee32da0718e61dcacc6bee1476b6805e39790cf3429f75773b42bdb70b09a98"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/object-values.md",
+    "format": "markdown",
+    "title": "Object.values",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/values/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/values/index.md",
+    "sha256": "ea9d8cd23994180530a5b86769209dfd01a6550222d283237853a44990832a5b"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/object-entries.md",
+    "format": "markdown",
+    "title": "Object.entries",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/entries/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/entries/index.md",
+    "sha256": "18845c402c42ce0d2571b0b651ea6a673b0b72e0a1372a892952cd46d2165b56"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/object-fromentries.md",
+    "format": "markdown",
+    "title": "Object.fromEntries",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/fromentries/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/object/fromentries/index.md",
+    "sha256": "b649757775bb0f530aba625e2fa4a4fbdbc574256baebcabe9925fc2a388215b"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/promise.md",
+    "format": "markdown",
+    "title": "Promise",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/index.md",
+    "sha256": "92deec1dda953fe58ca6737ea46a966aa0bc59eebe4c44d271e3a200874c14a6"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/promise-all.md",
+    "format": "markdown",
+    "title": "Promise.all",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/all/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/all/index.md",
+    "sha256": "4ffd303fa35782c110ef16fef701a5583434f72bf63225bd608c8d84f243f270"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/promise-allsettled.md",
+    "format": "markdown",
+    "title": "Promise.allSettled",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/allsettled/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/allsettled/index.md",
+    "sha256": "32e9fcb33cdeca21800fb9d08cab7d42fc78b4f8bf1347677e8478720f8e61ed"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/promise-race.md",
+    "format": "markdown",
+    "title": "Promise.race",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/race/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/race/index.md",
+    "sha256": "f9c0cad4271a5e14b057e3dfdd4b62efdda783a0585a11ef339fe95ae1b8dd7f"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript/promise-any.md",
+    "format": "markdown",
+    "title": "Promise.any",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/any/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/any/index.md",
+    "sha256": "778df345c758bba6251ffa60cbd3299e83b9efefb0b2d3fd7061202e6970b60b"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Basics.md",
+    "format": "markdown",
+    "title": "Basics",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Basics.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Basics.md",
+    "sha256": "c89617a7d260a61a8841f169e1e3c15af3cda5726f3b47218563e9b8870114f1"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Classes.md",
+    "format": "markdown",
+    "title": "Classes",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Classes.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Classes.md",
+    "sha256": "91569db6801e95d223ccd0dada8fb96f4e5af1b5f0539bab46a28649b0cd8bcc"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Everyday-Types.md",
+    "format": "markdown",
+    "title": "Everyday Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Everyday%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Everyday%20Types.md",
+    "sha256": "adc9483f9e39d222ea9288666ab8e483e5c0f6576370642b0296923a72a74d7a"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Modules.md",
+    "format": "markdown",
+    "title": "Modules",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Modules.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Modules.md",
+    "sha256": "48f0dfae0434b357c5bcef7aae3b29b37b3fce0f8d3ac4480cf0d5e2aa14ef2a"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/More-on-Functions.md",
+    "format": "markdown",
+    "title": "More on Functions",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/More%20on%20Functions.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/More%20on%20Functions.md",
+    "sha256": "9c3a434461a367add9a537de678f1727bbb8a82536bd3ece35c06ca0be61f0eb"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Narrowing.md",
+    "format": "markdown",
+    "title": "Narrowing",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Narrowing.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Narrowing.md",
+    "sha256": "038b0a915c4b2e56a436e1a7115fd175096b63e165ae6e3c91c22429aca58c84"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Object-Types.md",
+    "format": "markdown",
+    "title": "Object Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Object%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Object%20Types.md",
+    "sha256": "2eea0f3453af5dc3f30c01f4a5a84911fb2b993bbeb674a53e834f4d2a8e679a"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Type-Declarations.md",
+    "format": "markdown",
+    "title": "Type Declarations",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Declarations.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Declarations.md",
+    "sha256": "bf6bd5b9f10030014542840d418a72300f679ba3a18a5b540fc60ddf9128d193"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Conditional-Types.md",
+    "format": "markdown",
+    "title": "Conditional Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Conditional%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Conditional%20Types.md",
+    "sha256": "ede38b7951d19c8bae809095dd2aaef467bb230ac1234bae953161d54a856591"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Generics.md",
+    "format": "markdown",
+    "title": "Generics",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Generics.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Generics.md",
+    "sha256": "03ba6d7620fe02cfd7610507e895bc6ef5e20357d3a3ff4f9d7ad195d5381412"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Indexed-Access-Types.md",
+    "format": "markdown",
+    "title": "Indexed Access Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Indexed%20Access%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Indexed%20Access%20Types.md",
+    "sha256": "a88840be0146e887c5f4834f4bd6b8db5060c0a65f5d66e388e6e4a00e289c01"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Keyof-Type-Operator.md",
+    "format": "markdown",
+    "title": "Keyof Type Operator",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Keyof%20Type%20Operator.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Keyof%20Type%20Operator.md",
+    "sha256": "ced1ce061ded920d46fd5fbe2850c83676b705db045afefaefe168e2b419ce12"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Mapped-Types.md",
+    "format": "markdown",
+    "title": "Mapped Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Mapped%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Mapped%20Types.md",
+    "sha256": "2120004db82eeec68374fb221f55e9ccb0b03bc66a949a3a8ac3301e572e642d"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Template-Literal-Types.md",
+    "format": "markdown",
+    "title": "Template Literal Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Template%20Literal%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Template%20Literal%20Types.md",
+    "sha256": "42cfe959a7a84c64b9b5b6bd4f78d1f331421bed1a6c8a8c0ae3c41febb754fc"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript/Typeof-Type-Operator.md",
+    "format": "markdown",
+    "title": "Typeof Type Operator",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Typeof%20Type%20Operator.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/handbook-v2/Type%20Manipulation/Typeof%20Type%20Operator.md",
+    "sha256": "deadbbba6a77704aa9e0f7f70c87acf8991bc6a0796ccfe5d2884e7cf284dc1d"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/index.html",
+    "format": "sphinx-html",
+    "title": "pandas",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/index.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/index.html",
+    "sha256": "f902cf559bbf597bd5cff94632e39cf92b658fd8ecdf89e3f0429d41e39781f9",
+    "overview": {
+      "name": "pandas",
+      "paragraphs": [
+        "pandas is an open source"
+      ]
+    }
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/overview.html",
+    "format": "sphinx-html",
+    "title": "pandas overview",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/overview.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/overview.html",
+    "sha256": "c1e2438d3aaa1519dae5025d0636a8dd2e984b71ec894a92cca74a74f808c9e0",
+    "overview": {
+      "name": "pandas",
+      "paragraphs": [
+        "pandas is a Python package",
+        "The two primary data structures"
+      ]
+    }
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/01_table_oriented.html",
+    "format": "sphinx-html",
+    "title": "pandas 01 table oriented",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/01_table_oriented.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/01_table_oriented.html",
+    "sha256": "f1839b21b35f5ec073c1e91d7d278eab09453249a9e54d8c8ccf2e4532fe2ab2"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/02_read_write.html",
+    "format": "sphinx-html",
+    "title": "pandas 02 read write",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/02_read_write.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/02_read_write.html",
+    "sha256": "bb61dd688704009ec37f24a59e09b97774d3749268989efd3f6f4204ad504b83"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/03_subset_data.html",
+    "format": "sphinx-html",
+    "title": "pandas 03 subset data",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/03_subset_data.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/03_subset_data.html",
+    "sha256": "2be074d9904e718e27788992a2de5f1fb509b94979c3d03cd72b48f3c77e5e98"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/04_plotting.html",
+    "format": "sphinx-html",
+    "title": "pandas 04 plotting",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/04_plotting.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/04_plotting.html",
+    "sha256": "9271443ce46346dcb28fb1baa683889ae5b327ec684d4f34bf753a727e291273"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/05_add_columns.html",
+    "format": "sphinx-html",
+    "title": "pandas 05 add columns",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/05_add_columns.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/05_add_columns.html",
+    "sha256": "a10f6aff2305afeb6477259b26370bffbe679b36104929dbad626ab4e58b1aca"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/06_calculate_statistics.html",
+    "format": "sphinx-html",
+    "title": "pandas 06 calculate statistics",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/06_calculate_statistics.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/06_calculate_statistics.html",
+    "sha256": "0b476304cb6a234854f57a48927b43d2505e5d7d6e6579a888980905043908c4"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/07_reshape_table_layout.html",
+    "format": "sphinx-html",
+    "title": "pandas 07 reshape table layout",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/07_reshape_table_layout.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/07_reshape_table_layout.html",
+    "sha256": "cd887be53fd57aa37cf07771c78041d270b6ac537c42f82453012479839a791d"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/08_combine_dataframes.html",
+    "format": "sphinx-html",
+    "title": "pandas 08 combine dataframes",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/08_combine_dataframes.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/08_combine_dataframes.html",
+    "sha256": "cf653f9fbc39061bdae440fedd26358441972331c84b735dcd96b55adc3ae465"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/09_timeseries.html",
+    "format": "sphinx-html",
+    "title": "pandas 09 timeseries",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/09_timeseries.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/09_timeseries.html",
+    "sha256": "c0740ca36a8ccf5219b7d0b419db1937c9ad27ce0722c81b1210d9df7e9b687f"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/getting_started/intro_tutorials/10_text_data.html",
+    "format": "sphinx-html",
+    "title": "pandas 10 text data",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/10_text_data.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/getting_started/intro_tutorials/10_text_data.html",
+    "sha256": "9aa65f776bef75d718217406c5f8e8c6168e502db5afa4aba5e9e9f7236f0b77"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/10min.html",
+    "format": "sphinx-html",
+    "title": "pandas 10min",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/10min.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/10min.html",
+    "sha256": "9220209f82bb74988759f4ad9aa4f69957b8eee7785781d5644bdf59f2a376c1"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/basics.html",
+    "format": "sphinx-html",
+    "title": "pandas basics",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/basics.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/basics.html",
+    "sha256": "e8eef462da339adca613e52bbf0055060eb44d641107c02b83ccbb54e5244d01"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/dsintro.html",
+    "format": "sphinx-html",
+    "title": "pandas dsintro",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/dsintro.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/dsintro.html",
+    "sha256": "d5af0fa791e879285aff87a158e00b3e1cca8b1030f4d1b8870a6d2fa8eb56ca"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/indexing.html",
+    "format": "sphinx-html",
+    "title": "pandas indexing",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/indexing.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/indexing.html",
+    "sha256": "b81ee3f7673a77216c073dbfe75980d37985c7f18f28c02499fa20934083d7fd"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/missing_data.html",
+    "format": "sphinx-html",
+    "title": "pandas missing data",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/missing_data.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/missing_data.html",
+    "sha256": "4daba19f40e1a31bca8d23d8066035bb4520f8ea1947a6c250bc434478932beb"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/groupby.html",
+    "format": "sphinx-html",
+    "title": "pandas groupby",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/groupby.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/groupby.html",
+    "sha256": "e11ddc76b18db18328f0dc59b49d0dbf474ced9c85d3a4d8f8bae2b34f15788a"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/merging.html",
+    "format": "sphinx-html",
+    "title": "pandas merging",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/merging.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/merging.html",
+    "sha256": "0141aec82196f5668cbde1324f38c8b0209dbb9c37d641cad57dc67d85e6be39"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/reshaping.html",
+    "format": "sphinx-html",
+    "title": "pandas reshaping",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/reshaping.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/reshaping.html",
+    "sha256": "fb35be6fe1a2909d9295d9f896ccaab37697882ec7952b0cc414712be5faa8df"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/timeseries.html",
+    "format": "sphinx-html",
+    "title": "pandas timeseries",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/timeseries.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/timeseries.html",
+    "sha256": "c682dd96ebf84c5c0bc5ef27d48707e1ded8962d2cd64b5673608232be4326bb"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/categorical.html",
+    "format": "sphinx-html",
+    "title": "pandas categorical",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/categorical.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/categorical.html",
+    "sha256": "f2643db9e1c77824c0a0fad64f881fd62095d7bd9ae0acc3218bc37dcef97bbd"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/text.html",
+    "format": "sphinx-html",
+    "title": "pandas text",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/text.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/text.html",
+    "sha256": "6bad99012616fff49858dc9d4c8d8cb64d1b598ae66fdd022f699ee91c8e2e91"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/duplicates.html",
+    "format": "sphinx-html",
+    "title": "pandas duplicates",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/duplicates.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/duplicates.html",
+    "sha256": "7949c9224fabb926a6338c199e5b208d16e8df8bee536ff92b69c0c3198446c8"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/user_guide/copy_on_write.html",
+    "format": "sphinx-html",
+    "title": "pandas copy on write",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/user_guide/copy_on_write.html",
+    "sha256": "246034bb192fa1b7b5c90ce99b6d6e9bb73e9971c8600085684b56764dd858a0"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.html",
+    "sha256": "7c192f63ec032279bdebdf3f613464e90c1453ced9dfb243ba97d29bdf0c839c"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.Series.html",
+    "format": "sphinx-html",
+    "title": "pandas.Series",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.html",
+    "sha256": "9b597407824755a0ca3cb0a490e55f3879fa263c40afb131c1158718259576bd"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.Index.html",
+    "format": "sphinx-html",
+    "title": "pandas.Index",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Index.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Index.html",
+    "sha256": "b9d19bc6db7bb684151c671c09ca2addc9f7448000d77b4ad925a0bfdf42e2f7"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.read_csv.html",
+    "format": "sphinx-html",
+    "title": "pandas.read_csv",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_csv.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_csv.html",
+    "sha256": "fa2b5521e7a1211beaf5950c90cfeaf71c22a0f3937c0242dff69489ed2c6b3c"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.read_excel.html",
+    "format": "sphinx-html",
+    "title": "pandas.read_excel",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_excel.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_excel.html",
+    "sha256": "997510756c56d615318656a0abfbd427386d3311fd9f0ed59daf030fe242ad77"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.read_json.html",
+    "format": "sphinx-html",
+    "title": "pandas.read_json",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_json.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_json.html",
+    "sha256": "085c241893bbbb98315a08b4319cb75b7da0a0eef09464476cd4a859cc85e47f"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.read_parquet.html",
+    "format": "sphinx-html",
+    "title": "pandas.read_parquet",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_parquet.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.read_parquet.html",
+    "sha256": "5e4617031bcacd29f640806669c5021c395ca2eb59e4292587dfb0d5cdade150"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.concat.html",
+    "format": "sphinx-html",
+    "title": "pandas.concat",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.concat.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.concat.html",
+    "sha256": "f07f28d6adb0fa7624f16ca01ab9aa40bd67658c728d288c3be737798f7444c0"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.merge.html",
+    "format": "sphinx-html",
+    "title": "pandas.merge",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.merge.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.merge.html",
+    "sha256": "079a46d3e70cb30d800720fbfde7135fb446c8b2efab39d2bce8d17e3fb2aeac"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.pivot_table.html",
+    "format": "sphinx-html",
+    "title": "pandas.pivot_table",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.pivot_table.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.pivot_table.html",
+    "sha256": "38410ddef527cf0cd195b897ab3915e50f97936f085e89f1a4a3942341396f38"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.crosstab.html",
+    "format": "sphinx-html",
+    "title": "pandas.crosstab",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.crosstab.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.crosstab.html",
+    "sha256": "3e883b82e47075530822cad5499715ba8b0305b90c3b3b951a5fa1edcace9a59"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.to_datetime.html",
+    "format": "sphinx-html",
+    "title": "pandas.to_datetime",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.to_datetime.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.to_datetime.html",
+    "sha256": "e8b5849c3e2bf21bf1fbaf0231a40471eb9ec3fa11ca9677f6b8a1fe4036df4c"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.to_numeric.html",
+    "format": "sphinx-html",
+    "title": "pandas.to_numeric",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.to_numeric.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.to_numeric.html",
+    "sha256": "6aafa48b5e57fae40d8990c3f804157c25a440b14b2759ffe432a85c142b2541"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.isna.html",
+    "format": "sphinx-html",
+    "title": "pandas.isna",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.isna.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.isna.html",
+    "sha256": "526049967e89a3c18bbda6feeac3003d50143e0e6d48d291512f4f09cb1c2cb0"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.date_range.html",
+    "format": "sphinx-html",
+    "title": "pandas.date_range",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.date_range.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.date_range.html",
+    "sha256": "6a70e744d8e77a63e5f7b59a8d1b17aa72eae53418b9fa779bd959764880a2a6"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.cut.html",
+    "format": "sphinx-html",
+    "title": "pandas.cut",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.cut.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.cut.html",
+    "sha256": "e7a835155367e03b256d6c6eba8b49839a23192aa4dab81759650e24fc7eb8f5"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.get_dummies.html",
+    "format": "sphinx-html",
+    "title": "pandas.get_dummies",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.get_dummies.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.get_dummies.html",
+    "sha256": "cd2d8f023bf8d9a7e3018cecfd5ff25c4db5ce8a4ead3608c4498f011fa01312"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.head.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.head",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.head.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.head.html",
+    "sha256": "516ee18b6c34c9bc3f6d14d460d57cfa0c177c4036fe56d61dee337675d4df24"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.tail.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.tail",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.tail.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.tail.html",
+    "sha256": "9e165c55e916dc6f737460346f7bea07b35fec08e3d7009464ddc53adcf5e6ce"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.info.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.info",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.info.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.info.html",
+    "sha256": "141a85c32be13801fb28e9ea3537feaa8867b09d1dcda728a2061d391b65ab63"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.describe.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.describe",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.describe.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.describe.html",
+    "sha256": "b27f2862dec9a85483ec81d07234eb55682f4337f00461b6d581a0f9e77a5ef0"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.loc.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.loc",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.loc.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.loc.html",
+    "sha256": "0c1ab6e0568f18137abef447da586a8e0ce332a2ce06d796136d8fbeade14295"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.iloc.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.iloc",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.iloc.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.iloc.html",
+    "sha256": "4c403da4d88f6e412970d0dbde7666ca8817153915a450b4c7bd5881c761c364"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.dropna.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.dropna",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.dropna.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.dropna.html",
+    "sha256": "a435c30c3ef70faa3b03bb70d33989b1916884b4e8a881178773b453ea685dcc"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.fillna.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.fillna",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.fillna.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.fillna.html",
+    "sha256": "c3b9bf0dbbcb80d20484238a69392b0c545704f432e5ab75633b59c3fe14c466"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.groupby.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.groupby",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.groupby.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.groupby.html",
+    "sha256": "f402cb7b32b568e54de141dd931538eaf8686d3ca8e515fd18119cd5093e01d6"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.merge.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.merge",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.merge.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.merge.html",
+    "sha256": "2b6011a49f20939f1d3e40623c49b3837a1499e441c03d71215006525adb4933"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.sort_values.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.sort_values",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.sort_values.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.sort_values.html",
+    "sha256": "ea19bd300af15bfd4870da3f6e1325b16a2a3841769f07277ab4503fed2a0793"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.drop_duplicates.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.drop_duplicates",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.drop_duplicates.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.drop_duplicates.html",
+    "sha256": "e31f362ca8b52f626d01f6506f17b934f150aa2444e9ef7e72c56b206322afd2"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.rename.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.rename",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.rename.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.rename.html",
+    "sha256": "93da31e03999747cbba70239d3cda3c843c3c2a3033a410142baf98a3bb94a7c"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.assign.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.assign",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.assign.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.assign.html",
+    "sha256": "f6c59a3f2d9eee191ce1c85a81de26c4b36cc36516e351cdfb6c0cc36461de58"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.query.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.query",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.query.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.query.html",
+    "sha256": "d5c3d12ad055e1ee9c3384c742718da11fb9a2734cf4e9e78066fa7389506bab"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.to_csv.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.to_csv",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.to_csv.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.to_csv.html",
+    "sha256": "a2045e80d9c89f62dfc273efc096c7a32573cae59e271611553711987483dc9e"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.pivot_table.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.pivot_table",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.pivot_table.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.pivot_table.html",
+    "sha256": "692a09cda362c31840a409638ae010a69619acf66c3e05296ea30de760be2ae5"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.melt.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.melt",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.melt.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.melt.html",
+    "sha256": "738f1043dacf5f8109d319cdb18e77fe4b72b10ce819dcbac4128dea4a19b353"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.set_index.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.set_index",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.set_index.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.set_index.html",
+    "sha256": "7516edc4dd4d6e1e7027b67e25c1a1b78e9842ae0dfbbdb0353c3e1cc5386b41"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.reset_index.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.reset_index",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.reset_index.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.reset_index.html",
+    "sha256": "6b5adbf52facf6a992bc0b96ca4c0b77fd59b2fdd2f89b8b6b4e581d16d8c301"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.agg.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.agg",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.agg.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.agg.html",
+    "sha256": "d4f46b0ef458aa3021b7847d7ab824ddd21b8ddf318da141a5437922919328af"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.DataFrame.apply.html",
+    "format": "sphinx-html",
+    "title": "pandas.DataFrame.apply",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.apply.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.DataFrame.apply.html",
+    "sha256": "b6aab560ab46ad40d617b3a4aff783fc241ac1fdfe4d17b92dfa8d454a85302d"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.Series.value_counts.html",
+    "format": "sphinx-html",
+    "title": "pandas.Series.value_counts",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.value_counts.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.value_counts.html",
+    "sha256": "a7d446ce910cd576f03a7b1a985ea7e466f9cb516f1eb8494ee3d8dd8c58d45b"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.Series.map.html",
+    "format": "sphinx-html",
+    "title": "pandas.Series.map",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.map.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.map.html",
+    "sha256": "aed90dfb90834b5a44db1bd28bf9e1ddca43b105ad9d9fb19b6c761422d4e104"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/reference/api/pandas.Series.unique.html",
+    "format": "sphinx-html",
+    "title": "pandas.Series.unique",
+    "url": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.unique.html",
+    "download": "https://pandas.pydata.org/pandas-docs/version/3.0/reference/api/pandas.Series.unique.html",
+    "sha256": "7f2ff9c22def4204cf6670ef086e0093e0e0c71658ecde451c2868cb63e3d981"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/whatisnumpy.html",
+    "format": "sphinx-html",
+    "title": "NumPy whatisnumpy",
+    "url": "https://numpy.org/doc/2.3/user/whatisnumpy.html",
+    "download": "https://numpy.org/doc/2.3/user/whatisnumpy.html",
+    "sha256": "aef8956464e018a76c27b6d31541e9d195b9adc819f32f438846773736a6aeb0",
+    "overview": {
+      "name": "NumPy",
+      "paragraphs": [
+        "NumPy is the fundamental package"
+      ]
+    }
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/absolute_beginners.html",
+    "format": "sphinx-html",
+    "title": "NumPy absolute beginners",
+    "url": "https://numpy.org/doc/2.3/user/absolute_beginners.html",
+    "download": "https://numpy.org/doc/2.3/user/absolute_beginners.html",
+    "sha256": "c2123811b125c989414ed6e498ea126a5b37f40758519210b6b9de3b000a07f8"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/quickstart.html",
+    "format": "sphinx-html",
+    "title": "NumPy quickstart",
+    "url": "https://numpy.org/doc/2.3/user/quickstart.html",
+    "download": "https://numpy.org/doc/2.3/user/quickstart.html",
+    "sha256": "2739329f9b26063e0f78719c8ddb395588cf980fb310502bc20d5e06e988e6fb"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/basics.creation.html",
+    "format": "sphinx-html",
+    "title": "NumPy basics.creation",
+    "url": "https://numpy.org/doc/2.3/user/basics.creation.html",
+    "download": "https://numpy.org/doc/2.3/user/basics.creation.html",
+    "sha256": "c437dc6b2e6d7648c97286a43bb6f843dddb98d8d449c6a702c6a5d279a1a46d"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/basics.indexing.html",
+    "format": "sphinx-html",
+    "title": "NumPy basics.indexing",
+    "url": "https://numpy.org/doc/2.3/user/basics.indexing.html",
+    "download": "https://numpy.org/doc/2.3/user/basics.indexing.html",
+    "sha256": "843288d67c1de83326f69117542cb0075a63c7bf8ba82170e08d5b67972af902"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/basics.broadcasting.html",
+    "format": "sphinx-html",
+    "title": "NumPy basics.broadcasting",
+    "url": "https://numpy.org/doc/2.3/user/basics.broadcasting.html",
+    "download": "https://numpy.org/doc/2.3/user/basics.broadcasting.html",
+    "sha256": "40280644bfe27c70fc849a97da7ae600cc63b709b85370b1ed8139e27a0bc103"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/basics.types.html",
+    "format": "sphinx-html",
+    "title": "NumPy basics.types",
+    "url": "https://numpy.org/doc/2.3/user/basics.types.html",
+    "download": "https://numpy.org/doc/2.3/user/basics.types.html",
+    "sha256": "aee52e7fe06d07f91f2f832716052f124d52afdeff2338f8b3dfdfd4e37d5b13"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/basics.copies.html",
+    "format": "sphinx-html",
+    "title": "NumPy basics.copies",
+    "url": "https://numpy.org/doc/2.3/user/basics.copies.html",
+    "download": "https://numpy.org/doc/2.3/user/basics.copies.html",
+    "sha256": "182b45bfae9f79fa811fa616c305cb45d4ede8bef81199a2bb84ad72e0722d4a"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/user/basics.ufuncs.html",
+    "format": "sphinx-html",
+    "title": "NumPy basics.ufuncs",
+    "url": "https://numpy.org/doc/2.3/user/basics.ufuncs.html",
+    "download": "https://numpy.org/doc/2.3/user/basics.ufuncs.html",
+    "sha256": "b261d178c1f731dc534da6426ff2fc939e52db5226e32fe21e4ee63958617f22"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.array.html",
+    "format": "sphinx-html",
+    "title": "numpy.array",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.array.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.array.html",
+    "sha256": "2cca86076685f6dcd4ddbbce80401b76b2e9c0e526e1c937588d4901d1d19ef7"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.asarray.html",
+    "format": "sphinx-html",
+    "title": "numpy.asarray",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.asarray.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.asarray.html",
+    "sha256": "427bb627ddb4c3a5bda90ea41cdcd54b83a36db09f39bda5347173da679dea6f"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.arange.html",
+    "format": "sphinx-html",
+    "title": "numpy.arange",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.arange.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.arange.html",
+    "sha256": "785c13ea4d932f697ac0ff82d1746d4f80131e271e4d9824e9a296d660613b42"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.linspace.html",
+    "format": "sphinx-html",
+    "title": "numpy.linspace",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.linspace.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.linspace.html",
+    "sha256": "f4ed6dacacc994b2642f5f89f4419932a41399625284290907d7ec1d24067908"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.reshape.html",
+    "format": "sphinx-html",
+    "title": "numpy.reshape",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.reshape.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.reshape.html",
+    "sha256": "5193a31c639bae2c8b2fac7bbef72ce83c63d7b0b557927a8c7dc1e3bd388971"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.mean.html",
+    "format": "sphinx-html",
+    "title": "numpy.mean",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.mean.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.mean.html",
+    "sha256": "d50f77bbd224909e9af25efe62acbea4861d72300f51f27960864b2943f9ac84"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.concatenate.html",
+    "format": "sphinx-html",
+    "title": "numpy.concatenate",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.concatenate.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.concatenate.html",
+    "sha256": "f2383fc8615482e4a70be6f9e031b0df89cfd10296fe1d896815af024e59a3f1"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.where.html",
+    "format": "sphinx-html",
+    "title": "numpy.where",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.where.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.where.html",
+    "sha256": "2a7fa2c40d672c2d0b81885d5c352f04edc8b167a12b94eb0afd8138de15dd02"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.zeros.html",
+    "format": "sphinx-html",
+    "title": "numpy.zeros",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.zeros.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.zeros.html",
+    "sha256": "c6c4da41329302859b8929ade9d1fcefd7ae1596827c713b5ae6ad1d9999cee4"
+  },
+  {
+    "language": "Python",
+    "file": "numpy/reference/generated/numpy.ndarray.html",
+    "format": "sphinx-html",
+    "title": "numpy.ndarray",
+    "url": "https://numpy.org/doc/2.3/reference/generated/numpy.ndarray.html",
+    "download": "https://numpy.org/doc/2.3/reference/generated/numpy.ndarray.html",
+    "sha256": "c3d8c26444fb86fbc2555b0088b719b2acc2542a6a283e307cc20a1bc54b502d"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/users/explain/quick_start.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib quick start",
+    "url": "https://matplotlib.org/3.10.0/users/explain/quick_start.html",
+    "download": "https://matplotlib.org/3.10.0/users/explain/quick_start.html",
+    "sha256": "904dfcf1ed0c1c38475b587992d7bb45250ae7a69ecbf7edc4778dc7b963ab1e",
+    "overview": {
+      "name": "Matplotlib",
+      "paragraphs": [
+        "Matplotlib graphs your data"
+      ]
+    }
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/users/explain/figure/figure_intro.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib figure intro",
+    "url": "https://matplotlib.org/3.10.0/users/explain/figure/figure_intro.html",
+    "download": "https://matplotlib.org/3.10.0/users/explain/figure/figure_intro.html",
+    "sha256": "7a015351a4413dafb2bd0dcfc25e68fb5c5d80f73aa536d76855e4ffc5d28615"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/users/explain/axes/axes_intro.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib axes intro",
+    "url": "https://matplotlib.org/3.10.0/users/explain/axes/axes_intro.html",
+    "download": "https://matplotlib.org/3.10.0/users/explain/axes/axes_intro.html",
+    "sha256": "49e61f249f2393f467115c66e65060fe6114ab1340ccc5d174407f5f4c7ebf54"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/api/_as_gen/matplotlib.pyplot.subplots.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib matplotlib.pyplot.subplots",
+    "url": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.subplots.html",
+    "download": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.subplots.html",
+    "sha256": "b5d03108fc0d7a82a238decb329fe22507169fdcc5b9e6e365d79008a95c183a"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/api/_as_gen/matplotlib.pyplot.plot.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib matplotlib.pyplot.plot",
+    "url": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.plot.html",
+    "download": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.plot.html",
+    "sha256": "57123f26932570bd6b165775a3a890a66bb0b5e84cdfcd2f525448d7658f7af9"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/api/_as_gen/matplotlib.pyplot.scatter.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib matplotlib.pyplot.scatter",
+    "url": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.scatter.html",
+    "download": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.scatter.html",
+    "sha256": "85a29e86536e77b3cd6b65a00a647c36948ed9ef4117f93c609fb16c92c0d55a"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/api/_as_gen/matplotlib.pyplot.hist.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib matplotlib.pyplot.hist",
+    "url": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.hist.html",
+    "download": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.hist.html",
+    "sha256": "9bb7c8513a8646dc00018bdce20afadb3495cec608b9b7da3f0443a3497a7582"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/api/_as_gen/matplotlib.pyplot.bar.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib matplotlib.pyplot.bar",
+    "url": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.bar.html",
+    "download": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.bar.html",
+    "sha256": "f74fd96b1572487595b1188fcdf8d771b269a63799728ebe0ab80791aadfb175"
+  },
+  {
+    "language": "Python",
+    "file": "matplotlib/api/_as_gen/matplotlib.pyplot.savefig.html",
+    "format": "sphinx-html",
+    "title": "Matplotlib matplotlib.pyplot.savefig",
+    "url": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.savefig.html",
+    "download": "https://matplotlib.org/3.10.0/api/_as_gen/matplotlib.pyplot.savefig.html",
+    "sha256": "420edc52989b51acc59394646df8b84f4663de271ab490edf349241f32cb02dc"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/introduction.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial introduction",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/introduction.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/introduction.html",
+    "sha256": "d3e152247ed22ed73016debb3bb2622b50dd07908a03fa41667bd7025ddc74f9"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/controlflow.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial controlflow",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/controlflow.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/controlflow.html",
+    "sha256": "9c8d6eea236ade9241f57ac1d3bf18d0ced185fbc90203437c619f8b4c424693"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/datastructures.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial datastructures",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/datastructures.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/datastructures.html",
+    "sha256": "fe2190d618f09cb2092966f5ab89637f4c9ae2e72b18d3bc98fbada579330891"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/modules.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial modules",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/modules.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/modules.html",
+    "sha256": "229b0ddd7abb8f691ae8dea5681a0145388b068b63b5538eb6ddf44259bff8bb"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/inputoutput.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial inputoutput",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/inputoutput.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/inputoutput.html",
+    "sha256": "c7ea4820572b9eb974d496b1b360598dc9928be8a92961543db30dd157de94dd"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/errors.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial errors",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/errors.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/errors.html",
+    "sha256": "e209ecf6f5b8e518078a46af5c499506e7f5cce50ec8beaad271ed78c2dc6555"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/classes.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial classes",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/classes.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/classes.html",
+    "sha256": "37998b12f56286a3986d5fb5c5bc749edc2172acb66773c52870f6beb0425d71"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/stdlib.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial stdlib",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/stdlib.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/stdlib.html",
+    "sha256": "a2b7c159072d479ce212df24cfa7391d4a482b023305f77f38ec5adb566e1151"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/stdlib2.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial stdlib2",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/stdlib2.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/stdlib2.html",
+    "sha256": "0e52c7dd97bec61b0f2ebb21ee2d827b328715c1fdb8bc7a6439ca49e0fb2c09"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/venv.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial venv",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/venv.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/venv.html",
+    "sha256": "3f81fa4a035083a021e2ca65cab758518be3bd38eb14a4859d5cc7386c5fc454"
+  },
+  {
+    "language": "Python",
+    "file": "python-tutorial/floatingpoint.html",
+    "format": "sphinx-html",
+    "title": "Python tutorial floatingpoint",
+    "url": "https://docs.python.org/release/3.12.10/tutorial/floatingpoint.html",
+    "download": "https://docs.python.org/release/3.12.10/tutorial/floatingpoint.html",
+    "sha256": "5a93f3f5d30c62ab64b41b8bc278aef2cad6970a216dccba85ca30cf9241d53c"
+  },
+  {
+    "language": "Python",
+    "file": "requests/Requests.md",
+    "format": "markdown",
+    "title": "Requests",
+    "url": "https://github.com/psf/requests/blob/v2.32.5/README.md",
+    "download": "https://raw.githubusercontent.com/psf/requests/v2.32.5/README.md",
+    "sha256": "208d76712b5588525a2623a18f46786e7fa61d3dedbc56fddf39d67aa7df834b"
+  },
+  {
+    "language": "Python",
+    "file": "pandas/pandas-project-overview.md",
+    "format": "markdown",
+    "title": "pandas project overview",
+    "url": "https://github.com/pandas-dev/pandas/blob/v3.0.6/README.md",
+    "download": "https://raw.githubusercontent.com/pandas-dev/pandas/v3.0.6/README.md",
+    "sha256": "ca9cf77f319c4c6bab1cfa27e0bf0f7858258fff9e92dd8b7e43e54bea8eec7f"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/auto-cpp.md",
+    "format": "markdown",
+    "title": "auto",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/auto-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/auto-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "c8731d01992e7a3b64afd13797807f113d0e64993ad23f8dc980f969bb629cdd"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/decltype-cpp.md",
+    "format": "markdown",
+    "title": "decltype",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/decltype-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/decltype-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "d279d9084910317dfd8fd55af7e704d5ef54407c6b1edf51943da11f01afb0da"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/const-cpp.md",
+    "format": "markdown",
+    "title": "const",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/const-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "170b8c2f084e1c2b903f7d74d808ac799a515bdea5c8ecb4e40462dc43a293d3"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/constexpr-cpp.md",
+    "format": "markdown",
+    "title": "constexpr",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/constexpr-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/constexpr-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "b1cdd7dba9f144ac8dbb8198213bb5f304323f68edc189935596061950cca40b"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/pointers-cpp.md",
+    "format": "markdown",
+    "title": "pointers",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/pointers-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/pointers-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "e68f690d3e52e4b98b1f01f2a11e68d42ea5d0285dc430944e12200099979fff"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/references-cpp.md",
+    "format": "markdown",
+    "title": "references",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/references-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/references-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "a3b0796055dd62d77bfb99befc2d2c6581146064453a4cf870b583a41edd7074"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/lvalue-reference-declarator-amp.md",
+    "format": "markdown",
+    "title": "lvalue reference declarator amp",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/lvalue-reference-declarator-amp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/lvalue-reference-declarator-amp?view=msvc-170&accept=text/markdown",
+    "sha256": "37c5484aa282b74daa272bc6a73a1aac2f9547aa40e375de56dc7f9a1744dc15"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/rvalue-reference-declarator-amp-amp.md",
+    "format": "markdown",
+    "title": "rvalue reference declarator amp amp",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/rvalue-reference-declarator-amp-amp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/rvalue-reference-declarator-amp-amp?view=msvc-170&accept=text/markdown",
+    "sha256": "5e1a5a18944ab5e7481591fcfff1f5a147dcbb9b986eb9f72990a28482e21a9b"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/move-constructors-and-move-assignment-operators-cpp.md",
+    "format": "markdown",
+    "title": "move constructors and move assignment operators",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/move-constructors-and-move-assignment-operators-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "dc29258284d6e9c69de3c83c5f37d2c1b2794d0514956985ff667d300f1453cc"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/lambda-expressions-in-cpp.md",
+    "format": "markdown",
+    "title": "lambda expressions in",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/lambda-expressions-in-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/lambda-expressions-in-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "a29b1366fb2dfe0d3f7b7ddc625e4930f28f2f5d1621ed0b492682dba69ac5cd"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/templates-cpp.md",
+    "format": "markdown",
+    "title": "templates",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/templates-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "da789c2f22129fa3952218c0f91497c485e4a0278d6a558073d3591de5ad7dab"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/function-templates.md",
+    "format": "markdown",
+    "title": "function templates",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/function-templates?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/function-templates?view=msvc-170&accept=text/markdown",
+    "sha256": "a3d075a79d01c8adeddb3ad965119ee61afef13d9f4d585cb213a654f38ed3b7"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/class-templates.md",
+    "format": "markdown",
+    "title": "class templates",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/class-templates?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/class-templates?view=msvc-170&accept=text/markdown",
+    "sha256": "afd539aba8daa6ea682fe1e6afab70f46c7660f9857b618f820f686f193af157"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/namespaces-cpp.md",
+    "format": "markdown",
+    "title": "namespaces",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/namespaces-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/namespaces-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "253924df9ea5c8385ceb269b0df1061d674ee15abcdc777b2c965fb16b32a6e4"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/enumerations-cpp.md",
+    "format": "markdown",
+    "title": "enumerations",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/enumerations-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/enumerations-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "be51448feb5ec0d8deaec1227f92b59b3f40474ba3674e2b71120b24d360046e"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/classes-and-structs-cpp.md",
+    "format": "markdown",
+    "title": "classes and structs",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/classes-and-structs-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/classes-and-structs-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "4d0e23a9a248efea3e5937b9ce4b12b903d8578a7b91fbb2e74d2ec1775d037b"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/constructors-cpp.md",
+    "format": "markdown",
+    "title": "constructors",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/constructors-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "a29d30d54603d9e74aba68e8206495e1ba2ba4802bd90f71b01d6138d9026d77"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/destructors-cpp.md",
+    "format": "markdown",
+    "title": "destructors",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/destructors-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/destructors-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "6f79a35a853994975bca848b876f29f9f3ade179a94f5e228de3d3066baa847f"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/virtual-functions.md",
+    "format": "markdown",
+    "title": "virtual functions",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions?view=msvc-170&accept=text/markdown",
+    "sha256": "9bbbd3609fc7892b4454198369dbc23e49af3d704a619e5324f1b900a083daca"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/exception-handling-in-visual-cpp.md",
+    "format": "markdown",
+    "title": "exception handling in visual",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/exception-handling-in-visual-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/exception-handling-in-visual-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "ec97d637ad499e1cf51c047eb872c5599acea65196b06fe4fabfd96084bd68b7"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/smart-pointers-modern-cpp.md",
+    "format": "markdown",
+    "title": "smart pointers modern",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/smart-pointers-modern-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "5638528a6acacf1ae6779efe8b4a8c587fd58c389abaa4ca01363effc45bf2fa"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/how-to-create-and-use-unique-ptr-instances.md",
+    "format": "markdown",
+    "title": "how to create and use unique ptr instances",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-create-and-use-unique-ptr-instances?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-create-and-use-unique-ptr-instances?view=msvc-170&accept=text/markdown",
+    "sha256": "2f56a9ae356d8c64bbb8f10dd8ef67c1d448a6d3fbf39494283388f30ce0ecc7"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/how-to-create-and-use-shared-ptr-instances.md",
+    "format": "markdown",
+    "title": "how to create and use shared ptr instances",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-create-and-use-shared-ptr-instances?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/how-to-create-and-use-shared-ptr-instances?view=msvc-170&accept=text/markdown",
+    "sha256": "5d5fda3221cefbe1e92aaa8dee1ee6bace0192068e947f29512fefa331aed8d8"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/range-based-for-statement-cpp.md",
+    "format": "markdown",
+    "title": "range based for statement",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/range-based-for-statement-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/range-based-for-statement-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "169c6f599500cf036aadd53524273e8c048ac941a47dcfc7350177018993f363"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/if-else-statement-cpp.md",
+    "format": "markdown",
+    "title": "if else statement",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/if-else-statement-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/if-else-statement-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "ca8011d8af1e66e78bc6a6c9161bb09116259464ebc88b37f5bae37329a9470e"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/switch-statement-cpp.md",
+    "format": "markdown",
+    "title": "switch statement",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/switch-statement-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/switch-statement-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "329fa2eafe74f70dcb55460937d85be2d1a703e54300f295ec8459a06697fe59"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/while-statement-cpp.md",
+    "format": "markdown",
+    "title": "while statement",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/while-statement-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/while-statement-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "ce7f7472fbb2e62d72d7de1acbc28a01a3b0c0df0ed2de0052666f37244aeec6"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/functions-cpp.md",
+    "format": "markdown",
+    "title": "functions",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/functions-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/functions-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "3fb0f2321da06a985c1ce0edd042a0e5a7c491c513a9c9266b1622fa628b507d"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/type-conversions-and-type-safety-modern-cpp.md",
+    "format": "markdown",
+    "title": "type conversions and type safety modern",
+    "url": "https://learn.microsoft.com/en-us/cpp/cpp/type-conversions-and-type-safety-modern-cpp?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/cpp/type-conversions-and-type-safety-modern-cpp?view=msvc-170&accept=text/markdown",
+    "sha256": "c70883c4c3088aac5d09cdc4524ac19b6ae3668ff172ca64fbe49b1841217947"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/memory.md",
+    "format": "markdown",
+    "title": "memory",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/memory?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/memory?view=msvc-170&accept=text/markdown",
+    "sha256": "bd0a73d396e455aa392a94027bc5d0b10751d4dda182c20071f5438c95f0e96c"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/algorithms.md",
+    "format": "markdown",
+    "title": "algorithms",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/algorithms?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/algorithms?view=msvc-170&accept=text/markdown",
+    "sha256": "d96640ea06388fad2f493566818730954c15406f3a2645aa1fa6f22eda980d63"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/algorithm-functions.md",
+    "format": "markdown",
+    "title": "algorithm functions",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/algorithm-functions?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/algorithm-functions?view=msvc-170&accept=text/markdown",
+    "sha256": "49df61178257696a0feca6a506f377d18935c8f3c090ac948c43a369c3469466"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/iterator.md",
+    "format": "markdown",
+    "title": "iterator",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/iterator?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/iterator?view=msvc-170&accept=text/markdown",
+    "sha256": "6cb525dae271daac760736a045e70e0eb8a303b5288b1f6c623efbc4012e26f0"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/optional-class.md",
+    "format": "markdown",
+    "title": "optional class",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/optional-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/optional-class?view=msvc-170&accept=text/markdown",
+    "sha256": "dd8bda8c30451569b0620563145b7059c6260bf4f68d8dbb46fce708c7123072"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/shared-ptr-class.md",
+    "format": "markdown",
+    "title": "shared ptr class",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/shared-ptr-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/shared-ptr-class?view=msvc-170&accept=text/markdown",
+    "sha256": "a62d5b801b83c8b3a58c6f467a38bd9874f23f613eb772c6a769fd9672eecc69"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/unique-ptr-class.md",
+    "format": "markdown",
+    "title": "unique ptr class",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/unique-ptr-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/unique-ptr-class?view=msvc-170&accept=text/markdown",
+    "sha256": "aaf037b36b513881925387f75fd667a137bd2c9b84718ef5be26c4345704c6d8"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/basic-string-class.md",
+    "format": "markdown",
+    "title": "basic string class",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/basic-string-class?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/basic-string-class?view=msvc-170&accept=text/markdown",
+    "sha256": "3517d41455101e847148e5053686d695fb706d8b9d6aa3942f42aef09f2f5e5d"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/string-view.md",
+    "format": "markdown",
+    "title": "string view",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/string-view?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/string-view?view=msvc-170&accept=text/markdown",
+    "sha256": "dbd05acffe8113c25c47ff1a48d7b7987b2aa65ea1281834637a38917476252d"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/tuple-functions.md",
+    "format": "markdown",
+    "title": "tuple functions",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/tuple-functions?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/tuple-functions?view=msvc-170&accept=text/markdown",
+    "sha256": "0b775d1dd8604987cc2f8ceef0d153154542940c16c46d8a44bb8c2ff23eaacf"
+  },
+  {
+    "language": "C++",
+    "file": "cpp-guides/filesystem.md",
+    "format": "markdown",
+    "title": "filesystem",
+    "url": "https://learn.microsoft.com/en-us/cpp/standard-library/filesystem?view=msvc-170",
+    "download": "https://learn.microsoft.com/en-us/cpp/standard-library/filesystem?view=msvc-170&accept=text/markdown",
+    "sha256": "cdafe02fad57e4fd8b8ce20e1b43b8f0830b3a1ad21b99b0ae7be17fd79f0b58"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/arithmetic-operators.md",
+    "format": "markdown",
+    "title": "arithmetic operators",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/arithmetic-operators.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/arithmetic-operators.md",
+    "sha256": "0eb13ed1ad52d93e69e1f64672bcf86fd7b54c45c7c4fe6412b56d4e88dee63c"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/equality-operators.md",
+    "format": "markdown",
+    "title": "equality operators",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/equality-operators.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/equality-operators.md",
+    "sha256": "62cb212a3e744d041bc580749fe9294dde8514a8a352ebff661fc7e35cc840da"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/null-coalescing-operator.md",
+    "format": "markdown",
+    "title": "null coalescing operator",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/null-coalescing-operator.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/null-coalescing-operator.md",
+    "sha256": "098112b9561fc0ee153f79f66023360c5aec9cae2d62e6448c45039bb08cb8c6"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/lambda-expressions.md",
+    "format": "markdown",
+    "title": "lambda expressions",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/lambda-expressions.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/lambda-expressions.md",
+    "sha256": "ba6bc7952d6c8a057beb0a79330a510d622b098ece1c51a983d7f78f3efe87d6"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/switch-expression.md",
+    "format": "markdown",
+    "title": "switch expression",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/switch-expression.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/switch-expression.md",
+    "sha256": "ce096cb53094601941532376d2a8ca2bf62bae628369d86d1ef7974d10e5fc07"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/patterns.md",
+    "format": "markdown",
+    "title": "patterns",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/patterns.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/patterns.md",
+    "sha256": "a43ba66d8f50f40b4e1ab3cafbfc1660ce30b8c38281831a2f0904bd6845c3fe"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/collection-expressions.md",
+    "format": "markdown",
+    "title": "collection expressions",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/collection-expressions.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/operators/collection-expressions.md",
+    "sha256": "37b44bd69d367fa7310269db39b52d815e1b3e1d99216c3e737976697e4c360c"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/iteration-statements.md",
+    "format": "markdown",
+    "title": "iteration statements",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/iteration-statements.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/iteration-statements.md",
+    "sha256": "be3c11b771b62df6a7e18a66b47020b3fb2c9e13038e46ccc1f0990b5bc04744"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/selection-statements.md",
+    "format": "markdown",
+    "title": "selection statements",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/selection-statements.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/selection-statements.md",
+    "sha256": "86eef42531dfc7c76f9bb31a3e8de0f3fa8e9b1db834b00596dc69eba37fb097"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/exception-handling-statements.md",
+    "format": "markdown",
+    "title": "exception handling statements",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/exception-handling-statements.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/exception-handling-statements.md",
+    "sha256": "dc3dec76ffc5d02c604fa124c1a4a93c0a75f914b722cf66b6766401362ca0c6"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/using.md",
+    "format": "markdown",
+    "title": "using",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/using.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/language-reference/statements/using.md",
+    "sha256": "9d7f81b54120af6653ca7c8272ad143b004274da05bc9e91e9ae6afa3360ac87"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/classes.md",
+    "format": "markdown",
+    "title": "classes",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/types/classes.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/types/classes.md",
+    "sha256": "90fb908ea73b6994e69e9b58dcd8a3dfe62e451a3c5939be9b6984d0cad7fad2"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/interfaces.md",
+    "format": "markdown",
+    "title": "interfaces",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/types/interfaces.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/types/interfaces.md",
+    "sha256": "8a57af121b8f37abc425fb6a6a418ad3a0263f347321488573a04d54176c6781"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/generics.md",
+    "format": "markdown",
+    "title": "generics",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/types/generics.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/types/generics.md",
+    "sha256": "991de7c9cdd2ac7764e4df1f8846a3087e56896b8b31890a36057d779adfb986"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/inheritance.md",
+    "format": "markdown",
+    "title": "inheritance",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/object-oriented/inheritance.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/object-oriented/inheritance.md",
+    "sha256": "25f60e3a1ad011fc6fc35ae2b7e5f40c290bb3847987ae8ea756504f1d689089"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/polymorphism.md",
+    "format": "markdown",
+    "title": "polymorphism",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/object-oriented/polymorphism.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/object-oriented/polymorphism.md",
+    "sha256": "f50866313dcd02d68200cfbb12ce2c0d3b1e29cf72a37bff4faff612bbb1f26f"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/exceptions.md",
+    "format": "markdown",
+    "title": "exceptions",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/exceptions/index.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/fundamentals/exceptions/index.md",
+    "sha256": "ea860be4e1e8fc0cc13e67f516fa14bab70c5126cb8d39fcbaf5f845d0c6c13a"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/asynchronous-programming.md",
+    "format": "markdown",
+    "title": "asynchronous programming",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/asynchronous-programming/index.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/asynchronous-programming/index.md",
+    "sha256": "0419aa0d6d48cba9f91dc8b2d77720dac0626a536faa7dd1e2647721834f2362"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/async-return-types.md",
+    "format": "markdown",
+    "title": "async return types",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/asynchronous-programming/async-return-types.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/asynchronous-programming/async-return-types.md",
+    "sha256": "37fde801f7e04088c78d625688852dc8984827c70322e12beb75c8189f939283"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/introduction-to-linq-queries.md",
+    "format": "markdown",
+    "title": "introduction to linq queries",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/get-started/introduction-to-linq-queries.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/get-started/introduction-to-linq-queries.md",
+    "sha256": "cf5e550764c4496ba4cb9360a5f276c53d40a1559a46a121d4a90e6399022797"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/filtering-data.md",
+    "format": "markdown",
+    "title": "filtering data",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/standard-query-operators/filtering-data.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/standard-query-operators/filtering-data.md",
+    "sha256": "98223e761360b30caad696bfa3128cd566e0562e20b8a9d645aba541d287f46a"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/grouping-data.md",
+    "format": "markdown",
+    "title": "grouping data",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/standard-query-operators/grouping-data.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/standard-query-operators/grouping-data.md",
+    "sha256": "a49edcb87be3d34cd9997f50f3bfaf81a170fb48ba992cab68c98026cf5380af"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/join-operations.md",
+    "format": "markdown",
+    "title": "join operations",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/standard-query-operators/join-operations.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/linq/standard-query-operators/join-operations.md",
+    "sha256": "78ef6cac30f9cab26303be1d65ef2cfb8b41fd0f00aaeddf4994fbb9bc1cda25"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/properties.md",
+    "format": "markdown",
+    "title": "properties",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/programming-guide/classes-and-structs/properties.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/programming-guide/classes-and-structs/properties.md",
+    "sha256": "a2da00782675dc01d8fbe42bfbe4f9b30510a4bdcb1ea86b19f4c66c6b87e587"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/delegates.md",
+    "format": "markdown",
+    "title": "delegates",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/programming-guide/delegates/index.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/programming-guide/delegates/index.md",
+    "sha256": "a954ccdee4b996911b0471d8f2758aadbbcffd420082cfacc34bfff3c3299f50"
+  },
+  {
+    "language": "C#",
+    "file": "csharp-guides/events.md",
+    "format": "markdown",
+    "title": "events",
+    "url": "https://github.com/dotnet/docs/blob/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/programming-guide/events/index.md",
+    "download": "https://raw.githubusercontent.com/dotnet/docs/657306b1f59a35e9bcf1d7905bd9ee02174075b6/docs/csharp/programming-guide/events/index.md",
+    "sha256": "c2d8ca49157d969d43108987d14c0dfa63c832e73c36e4e1498ed689312804f8"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.String.java",
+    "format": "javadoc",
+    "title": "java.lang.String",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/String.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/String.java",
+    "sha256": "449cb9a2b74976b019160caeb9bc16fa76b2bb64be2a626543de859fdbea2b14"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.StringBuilder.java",
+    "format": "javadoc",
+    "title": "java.lang.StringBuilder",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/StringBuilder.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/StringBuilder.java",
+    "sha256": "d45975c4b0358fb1e3ac49efacfbd7667b0d87a17c8963ce884c6ad539ae9a15"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Object.java",
+    "format": "javadoc",
+    "title": "java.lang.Object",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Object.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Object.java",
+    "sha256": "e73d59e14502368925b23870aa9bf1a306a4bf6ae615443416f7a97b3a3e86c1"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Integer.java",
+    "format": "javadoc",
+    "title": "java.lang.Integer",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Integer.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Integer.java",
+    "sha256": "3e8ea18d883b9cc30d765234dc428457a494cf0efd65fea8e9adf91e3c6aa01a"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Enum.java",
+    "format": "javadoc",
+    "title": "java.lang.Enum",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Enum.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Enum.java",
+    "sha256": "e641dca90bc2877d97cc996bd3701984ecec5924f9eb8d5067c5712d026b77e7"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Math.java",
+    "format": "javadoc",
+    "title": "java.lang.Math",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Math.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Math.java",
+    "sha256": "1264b299cbffe5611764dc9a626f9beb2a02728a1651f3f3fee1e0b767924151"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Comparable.java",
+    "format": "javadoc",
+    "title": "java.lang.Comparable",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Comparable.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Comparable.java",
+    "sha256": "452596856e94849620871bf30b8c4def213cbf730c8dde53c61f0e4f500ea354"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Iterable.java",
+    "format": "javadoc",
+    "title": "java.lang.Iterable",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Iterable.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Iterable.java",
+    "sha256": "745ac29fdcfb8887a461e5dd70b673024adb8a8ea54644724cbc4a3a09e23492"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Runnable.java",
+    "format": "javadoc",
+    "title": "java.lang.Runnable",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Runnable.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Runnable.java",
+    "sha256": "a8f812b42a1df6980530ecaf9710b2d04f9ed72ffb4f40dcd348af1e1fd8c70d"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.AutoCloseable.java",
+    "format": "javadoc",
+    "title": "java.lang.AutoCloseable",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/AutoCloseable.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/AutoCloseable.java",
+    "sha256": "c3b4b865234a0dfb3c974c0001f706d6e05a4d4987063a795a610c9886147b81"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.Exception.java",
+    "format": "javadoc",
+    "title": "java.lang.Exception",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Exception.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/Exception.java",
+    "sha256": "d3858121c341cf6b8babc190ac6b369ade54d80a615b7453d420c1ed54fea57f"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.lang.RuntimeException.java",
+    "format": "javadoc",
+    "title": "java.lang.RuntimeException",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/RuntimeException.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/lang/RuntimeException.java",
+    "sha256": "4f04cfd6d50341c920fc01917bffe932a0b86f06179fd52ac8eba293a3078e5c"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.stream.Stream.java",
+    "format": "javadoc",
+    "title": "java.util.stream.Stream",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/Stream.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/Stream.java",
+    "sha256": "3524f25b18c080153554ee03c85d7c82a6b3180c1b5153702358126cf2056f8f"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.stream.IntStream.java",
+    "format": "javadoc",
+    "title": "java.util.stream.IntStream",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/IntStream.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/IntStream.java",
+    "sha256": "620c46ace2477bfbaa30309bdb0cf15e4a027c15737f10f16be15b66469a4051"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.stream.Collectors.java",
+    "format": "javadoc",
+    "title": "java.util.stream.Collectors",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/Collectors.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/Collectors.java",
+    "sha256": "0d0221d083f9c5f1c29fa39c1a4c7fb9faf003f014b38a4a2f2f574a9110b989"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.stream.Collector.java",
+    "format": "javadoc",
+    "title": "java.util.stream.Collector",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/Collector.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/stream/Collector.java",
+    "sha256": "2c40775adef5c2a04bd0b8c319cd25579743a9bf0aea4cbb964225978edd362c"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.function.Function.java",
+    "format": "javadoc",
+    "title": "java.util.function.Function",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Function.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Function.java",
+    "sha256": "e571de19d29164230773b9d1e532179c0dd5b41250e461999c0fe34d529b99e6"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.function.Predicate.java",
+    "format": "javadoc",
+    "title": "java.util.function.Predicate",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Predicate.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Predicate.java",
+    "sha256": "a5f4ddfaa690778a992661d9546b85b87290a7135e1feac1be45aced1beb1970"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.function.Consumer.java",
+    "format": "javadoc",
+    "title": "java.util.function.Consumer",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Consumer.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Consumer.java",
+    "sha256": "78ad089a7f066f07815a9eaa4aed9214c24891633e9e3f66c266cf477a0d8377"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.function.Supplier.java",
+    "format": "javadoc",
+    "title": "java.util.function.Supplier",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Supplier.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/function/Supplier.java",
+    "sha256": "171d5ee2ab1288ee3d90379e0be7bd54f1cbae8669a8de9d2b730f67204da3a4"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.concurrent.CompletableFuture.java",
+    "format": "javadoc",
+    "title": "java.util.concurrent.CompletableFuture",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/concurrent/CompletableFuture.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/concurrent/CompletableFuture.java",
+    "sha256": "3d350ceb3bc6b5d22edd71065693d742480f01a5640a681d8413cc7c82185db4"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.concurrent.ExecutorService.java",
+    "format": "javadoc",
+    "title": "java.util.concurrent.ExecutorService",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/concurrent/ExecutorService.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/concurrent/ExecutorService.java",
+    "sha256": "5447d762cb44da08528f836c43d5e09d091ee00429c4a988fd1e4dbd924fea7a"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.concurrent.ConcurrentHashMap.java",
+    "format": "javadoc",
+    "title": "java.util.concurrent.ConcurrentHashMap",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/concurrent/ConcurrentHashMap.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/concurrent/ConcurrentHashMap.java",
+    "sha256": "773a1d87bd3dac298bb0dafaa274a83b4b3a48cbc21563b46e603cf4cf8da3b8"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.time.LocalDate.java",
+    "format": "javadoc",
+    "title": "java.time.LocalDate",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/LocalDate.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/LocalDate.java",
+    "sha256": "af2ff647d3a2e8523a3e2474509a0b7ff7d9a2f0a799e7fd72a40c31fab76296"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.time.LocalDateTime.java",
+    "format": "javadoc",
+    "title": "java.time.LocalDateTime",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/LocalDateTime.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/LocalDateTime.java",
+    "sha256": "d4d89bbbf19f88dc2065a7896a48f625e2b2749b7595385652edfe9ef80bf807"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.time.Instant.java",
+    "format": "javadoc",
+    "title": "java.time.Instant",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/Instant.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/Instant.java",
+    "sha256": "f29b1c41dedf5e52f3bb00252d0fd896a1a1e2a8ca47d57cb300f901ca2d5d4b"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.time.Duration.java",
+    "format": "javadoc",
+    "title": "java.time.Duration",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/Duration.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/time/Duration.java",
+    "sha256": "6ea3d94e38d6866500b3548f54f526f3d88bd144411c36481da548017c5f643b"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.nio.file.Path.java",
+    "format": "javadoc",
+    "title": "java.nio.file.Path",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/nio/file/Path.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/nio/file/Path.java",
+    "sha256": "cdaadcfd731405dcdbffe91ebf1b4dec6eae9db5eab6197a925a6e4a7b806ff7"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.nio.file.Files.java",
+    "format": "javadoc",
+    "title": "java.nio.file.Files",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/nio/file/Files.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/nio/file/Files.java",
+    "sha256": "18be20b7082a4e09167881059cb656c77b4337919c8cc5bdf1151bd5474b6f63"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.io.BufferedReader.java",
+    "format": "javadoc",
+    "title": "java.io.BufferedReader",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/io/BufferedReader.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/io/BufferedReader.java",
+    "sha256": "efaa60153aaa8bb1bfd810cd51d85b6abdcceebf2323c9adcfddf1f09035005d"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.io.BufferedWriter.java",
+    "format": "javadoc",
+    "title": "java.io.BufferedWriter",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/io/BufferedWriter.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/io/BufferedWriter.java",
+    "sha256": "c147355709aa079d4157e70f8e5a11821845f27658c44c7319409709c67e2465"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.math.BigDecimal.java",
+    "format": "javadoc",
+    "title": "java.math.BigDecimal",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/math/BigDecimal.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/math/BigDecimal.java",
+    "sha256": "80369962c6cabc3d5225f0244b3f6de28ec73d494a8aeaed1f56b4eca99d68e2"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.math.BigInteger.java",
+    "format": "javadoc",
+    "title": "java.math.BigInteger",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/math/BigInteger.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/math/BigInteger.java",
+    "sha256": "9c0325caf3416ee66491d526689f8dccf57b1eb215e0b1356879da7235dbf35b"
+  },
+  {
+    "language": "Java",
+    "file": "java-guides/java.util.regex.Pattern.java",
+    "format": "javadoc",
+    "title": "java.util.regex.Pattern",
+    "url": "https://github.com/openjdk/jdk21u/blob/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/regex/Pattern.java",
+    "download": "https://raw.githubusercontent.com/openjdk/jdk21u/44be5c6faa2608aa81e9bf95d7aeb669a5308e1c/src/java.base/share/classes/java/util/regex/Pattern.java",
+    "sha256": "8e197eab58a049d573ec24cf98210660df48080718fd6293ae2d538a6402f0d3"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/language-overview.md",
+    "format": "markdown",
+    "title": "language overview",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/language_overview/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/language_overview/index.md",
+    "sha256": "21b15636f0ff64d30b3e3ef48c694fd96876dba341f711bcdf22d14a3727c10a"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/grammar-and-types.md",
+    "format": "markdown",
+    "title": "grammar and types",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/grammar_and_types/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/grammar_and_types/index.md",
+    "sha256": "0fa7023008fb32cdc670d5138be2b21b64d90e0fc458a47fc6cf05b33433588a"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/control-flow-and-error-handling.md",
+    "format": "markdown",
+    "title": "control flow and error handling",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/control_flow_and_error_handling/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/control_flow_and_error_handling/index.md",
+    "sha256": "d600e0768242290add5045e599ff534a200a2891cb2f282253e6eab7a6388ffa"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/loops-and-iteration.md",
+    "format": "markdown",
+    "title": "loops and iteration",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/loops_and_iteration/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/loops_and_iteration/index.md",
+    "sha256": "1c7fc419ee4f6db4e9b3a8574e5723cbba1492c8b242dfd746e4563f43c2d154"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/functions.md",
+    "format": "markdown",
+    "title": "functions",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/functions/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/functions/index.md",
+    "sha256": "11e59a5c148dd61a3e629c5792b7999a7ccce4a21ccb296dd91509b685a52ba9"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/closures.md",
+    "format": "markdown",
+    "title": "closures",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/closures/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/closures/index.md",
+    "sha256": "ae1a6ecd7f8e446bef7a1a689c082a88569e8b506f61e93b7dfdf2768a896fdd"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/expressions-and-operators.md",
+    "format": "markdown",
+    "title": "expressions and operators",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/expressions_and_operators/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/expressions_and_operators/index.md",
+    "sha256": "98fc1ca2059322d3283016cf55f26803b1ce05f644e56f08846fbfed2c82c372"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/numbers-and-strings.md",
+    "format": "markdown",
+    "title": "numbers and strings",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/numbers_and_strings/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/numbers_and_strings/index.md",
+    "sha256": "e089b5cbcec9b195e0ebbd59612e964a210ea85a35b8cf42e222c1cb68e68ee5"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/working-with-objects.md",
+    "format": "markdown",
+    "title": "working with objects",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/working_with_objects/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/working_with_objects/index.md",
+    "sha256": "559ff419bc796a0c3d05c1c56507c4493c27ebe183ff4f1679f10ca2be6f8b71"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/using-classes.md",
+    "format": "markdown",
+    "title": "using classes",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/using_classes/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/using_classes/index.md",
+    "sha256": "8ad65d83695d0c88d5c2c1634c1d3f7e4f4fe8b63bc3e4b0eda44e8d1dbc434f"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/using-promises.md",
+    "format": "markdown",
+    "title": "using promises",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/using_promises/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/using_promises/index.md",
+    "sha256": "f7af04e405c512d3bb628c55ac0d9a51e921e747ea8a7437749fa2de5d55fba9"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/modules.md",
+    "format": "markdown",
+    "title": "modules",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/modules/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/modules/index.md",
+    "sha256": "b0009c393e02c3a0343abefc2ab574fb580392e0f0bddf1373ff3070fc508711"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/equality-comparisons-and-sameness.md",
+    "format": "markdown",
+    "title": "equality comparisons and sameness",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/equality_comparisons_and_sameness/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/equality_comparisons_and_sameness/index.md",
+    "sha256": "beb2bd123da3bb27fcc72306fe30a779a4946ec80e2e3736c24fe2cbb7c49e35"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/inheritance-and-the-prototype-chain.md",
+    "format": "markdown",
+    "title": "inheritance and the prototype chain",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/inheritance_and_the_prototype_chain/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/inheritance_and_the_prototype_chain/index.md",
+    "sha256": "89e78068332e8f36bfa607f750ba5e85a9fb004e98d4500af32e0930a06dce1c"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/iterators-and-generators.md",
+    "format": "markdown",
+    "title": "iterators and generators",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/iterators_and_generators/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/iterators_and_generators/index.md",
+    "sha256": "24e65d0bc1c130ef226946bc8596ee8be205d2f9633e91e1e5f92ef630a5b812"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/indexed-collections.md",
+    "format": "markdown",
+    "title": "indexed collections",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/indexed_collections/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/indexed_collections/index.md",
+    "sha256": "19f95bdda640bdc9775cc0adfcf5c4ce6128fabd89b2de60f315d61392a0e409"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/keyed-collections.md",
+    "format": "markdown",
+    "title": "keyed collections",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/keyed_collections/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/keyed_collections/index.md",
+    "sha256": "9a064d2c6bc21265c8de2f033d1b50a85deb743ab4237ecf4e6e139e16978ecc"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/data-structures.md",
+    "format": "markdown",
+    "title": "data structures",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/data_structures/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/data_structures/index.md",
+    "sha256": "46c4a43cd338fbcc227d36701f0f0230dc28e80987b6add82e6aafde13e0a7a7"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/regular-expressions.md",
+    "format": "markdown",
+    "title": "regular expressions",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/regular_expressions/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/regular_expressions/index.md",
+    "sha256": "ec697d8fdaef8341aae69a57930816d8814c2b1a142c620e962235d1fe894004"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-guides/typed-arrays.md",
+    "format": "markdown",
+    "title": "typed arrays",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/typed_arrays/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/guide/typed_arrays/index.md",
+    "sha256": "3fb76ce04e469f1e142db10e5652f0e398242d081c21cc332b1166a440b83c9f"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/String.md",
+    "format": "markdown",
+    "title": "String",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/index.md",
+    "sha256": "49eacdc1a10bf086d5fe84be7bf348e3686c5e4f9e6d0292c96237824721ddc1"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Number.md",
+    "format": "markdown",
+    "title": "Number",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/number/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/number/index.md",
+    "sha256": "024211362d041b799abfb5279e0dc9c4955fe03a0ccd26a8036700abf0b31b12"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Date.md",
+    "format": "markdown",
+    "title": "Date",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/date/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/date/index.md",
+    "sha256": "ae720699b1dbde159dba7da2b7e50d2ade8ab0986cae6f5f093642391f7bc5b2"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/RegExp.md",
+    "format": "markdown",
+    "title": "RegExp",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/regexp/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/regexp/index.md",
+    "sha256": "a133ee3871737faeac4db60433b5ca0bdf3be44893db39164f07857514906b07"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/JSON.md",
+    "format": "markdown",
+    "title": "JSON",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/json/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/json/index.md",
+    "sha256": "656f93c9ef257a8ab7c8d3cbf7235194d1d54f77efb3f38d24400088964c997d"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/JSON.parse.md",
+    "format": "markdown",
+    "title": "JSON.parse",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/json/parse/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/json/parse/index.md",
+    "sha256": "578e8a6e13cdd3f52b1dc4882b31296988f3a58954d4096db418e8d5f938b9a6"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/JSON.stringify.md",
+    "format": "markdown",
+    "title": "JSON.stringify",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/json/stringify/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/json/stringify/index.md",
+    "sha256": "90c245376b62b9306844de483d4267e9fed4f4d37e3cc636fb3c06c22d5c58a8"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Math.md",
+    "format": "markdown",
+    "title": "Math",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/math/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/math/index.md",
+    "sha256": "ef954e737b224ad216cbde0a76573f51ab019c017a104c8be3071db92c613163"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Math.round.md",
+    "format": "markdown",
+    "title": "Math.round",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/math/round/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/math/round/index.md",
+    "sha256": "5cd4d2d874c42d3ce1cb7da59ea580c74fd493a007fd16f06661f2c2cce8c9c8"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/String.includes.md",
+    "format": "markdown",
+    "title": "String.includes",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/includes/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/includes/index.md",
+    "sha256": "0735a2fd613ec5c315ba174319f61092094ac1b27c16f76bc8eb7393a2fb1c46"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/String.split.md",
+    "format": "markdown",
+    "title": "String.split",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/split/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/split/index.md",
+    "sha256": "243ef08a0d5e4d79d09937c8717c0edeac321e7cfd260d9f88b7bcda4f5166b1"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/String.trim.md",
+    "format": "markdown",
+    "title": "String.trim",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/trim/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/trim/index.md",
+    "sha256": "fb3862de922e3f1fe4e1f2598e9869948ddadd0401a76fc8848730af23356d20"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/String.replace.md",
+    "format": "markdown",
+    "title": "String.replace",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/replace/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/string/replace/index.md",
+    "sha256": "fbab54bf0ef67824a3d0dc2dadc52264f17b21bb148a4d8be801865a4c19cc49"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Promise.then.md",
+    "format": "markdown",
+    "title": "Promise.then",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/then/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/then/index.md",
+    "sha256": "b2b6af86c21bfd882d4124398adb042ff213ce65b6f0fd5049d8714f0eb18219"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Promise.catch.md",
+    "format": "markdown",
+    "title": "Promise.catch",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/catch/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/catch/index.md",
+    "sha256": "87f035e772826eae2e35228c83979c20ab002f2b9d79d3b9337f6268eef94593"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Promise.finally.md",
+    "format": "markdown",
+    "title": "Promise.finally",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/finally/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/promise/finally/index.md",
+    "sha256": "355371c890debf59f5c9d1336440e0cf3e40ce0396fba075433d4ff312b1e855"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Error.md",
+    "format": "markdown",
+    "title": "Error",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/error/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/error/index.md",
+    "sha256": "390e52b19ab6af23904d8258f588f1d8c5c80d4b9e59838f45db514293d04982"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/Symbol.md",
+    "format": "markdown",
+    "title": "Symbol",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/symbol/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/symbol/index.md",
+    "sha256": "2ecf7fcd687592cd8f944198f7a2bdfe56c6e07cab7b1e9530fe467c4ff41cda"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/BigInt.md",
+    "format": "markdown",
+    "title": "BigInt",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/bigint/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/bigint/index.md",
+    "sha256": "24d62b5632e1d72692274a2e6e274164fbfc362ff77bd5e98b3f0f45f47f0107"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/WeakMap.md",
+    "format": "markdown",
+    "title": "WeakMap",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/weakmap/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/weakmap/index.md",
+    "sha256": "d3cbac48d3781b71502e57d59d654fc2f7b3ed41e71b733debd7b2eee5667a4f"
+  },
+  {
+    "language": "JavaScript",
+    "file": "javascript-api/WeakSet.md",
+    "format": "markdown",
+    "title": "WeakSet",
+    "url": "https://github.com/mdn/content/blob/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/weakset/index.md",
+    "download": "https://raw.githubusercontent.com/mdn/content/72ea5f75d04d20444bad826d267ee21ff1d39a22/files/en-us/web/javascript/reference/global_objects/weakset/index.md",
+    "sha256": "f70a0ea6b2c3d87d7f18145d0b07eaadb359a5f9b7f6cdb8659066e0b9301ec7"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Declaration-Merging.md",
+    "format": "markdown",
+    "title": "Declaration Merging",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Declaration%20Merging.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Declaration%20Merging.md",
+    "sha256": "b554d7e08ddc6a4a39747d52d7bab2a84907a80fc38f73707329e151a28e717c"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Decorators.md",
+    "format": "markdown",
+    "title": "Decorators",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Decorators.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Decorators.md",
+    "sha256": "785f7bc3aacd7cf7ad352e649dd7c2e3823a63fdbc297e9ea935b03b75c58d0b"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Enums.md",
+    "format": "markdown",
+    "title": "Enums",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Enums.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Enums.md",
+    "sha256": "d386ca0536fc467af334f28d21eaf6793bc7e4b7b437173c18c8b137f67bd1d4"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Iterators-and-Generators.md",
+    "format": "markdown",
+    "title": "Iterators and Generators",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Iterators%20and%20Generators.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Iterators%20and%20Generators.md",
+    "sha256": "cbe40fa53b7a215045894c7216bea4d00c2f8102c70d471f10185f246bfba866"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/JSX.md",
+    "format": "markdown",
+    "title": "JSX",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/JSX.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/JSX.md",
+    "sha256": "ca3591c3b50667cd231ad24d52a08f83a8292dce4e9fb03a9193f1f8f3c1ff07"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Mixins.md",
+    "format": "markdown",
+    "title": "Mixins",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Mixins.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Mixins.md",
+    "sha256": "be0a507a7259c51640cf44441473cffc6a1ec5600ecbeee0c3a32be2f7fce822"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Namespaces-and-Modules.md",
+    "format": "markdown",
+    "title": "Namespaces and Modules",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Namespaces%20and%20Modules.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Namespaces%20and%20Modules.md",
+    "sha256": "e3d5054ae972a4e39393629a002b42b866b32ac3be7ecad239c3de3971d8a2d5"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Namespaces.md",
+    "format": "markdown",
+    "title": "Namespaces",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Namespaces.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Namespaces.md",
+    "sha256": "b6e88cbc9e183a9459a21d830a09de497c5cadc8a4eb4eaa8e83d8b6be5c6247"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Symbols.md",
+    "format": "markdown",
+    "title": "Symbols",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Symbols.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Symbols.md",
+    "sha256": "531ff5db4e1342086b4f8318159cda1ee9a29c73c2ecf4eacbbc50ddb19c6866"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Type-Compatibility.md",
+    "format": "markdown",
+    "title": "Type Compatibility",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Type%20Compatibility.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Type%20Compatibility.md",
+    "sha256": "b5c05639f55ea988355ab2a136f9d592b68c627cf3b63395761fb457d47ff8ea"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Type-Inference.md",
+    "format": "markdown",
+    "title": "Type Inference",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Type%20Inference.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Type%20Inference.md",
+    "sha256": "5fa082951780a106c8c223dafe8a235754d7b81e3576dc413a11306096ffeaf3"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Utility-Types.md",
+    "format": "markdown",
+    "title": "Utility Types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Utility%20Types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Utility%20Types.md",
+    "sha256": "105332cd9049621771636a62ac1ae34732515b6bd696b36d98edff0d9496a934"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-reference/Variable-Declarations.md",
+    "format": "markdown",
+    "title": "Variable Declarations",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Variable%20Declarations.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/documentation/copy/en/reference/Variable%20Declarations.md",
+    "sha256": "9e08484094424de7f69a4a571c7a1db77cb2f3f0ce381d23882e91fc68bc81cb"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-strict.md",
+    "format": "markdown",
+    "title": "tsconfig strict",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/strict.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/strict.md",
+    "sha256": "54a65294ba7dbd6afdde66ed0c493803815bf9111073ef17844243fc7de6f51e"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-strictNullChecks.md",
+    "format": "markdown",
+    "title": "tsconfig strictNullChecks",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/strictNullChecks.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/strictNullChecks.md",
+    "sha256": "dcf5bed7980df980c571cbfe8c38f3fdeb1f92c153d7ea13b03288e95b83140a"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-noImplicitAny.md",
+    "format": "markdown",
+    "title": "tsconfig noImplicitAny",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/noImplicitAny.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/noImplicitAny.md",
+    "sha256": "053f97a38022dff8ea63c74a218ce9acd61909e93ae3f36ca563bb7fbe68577b"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-target.md",
+    "format": "markdown",
+    "title": "tsconfig target",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/target.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/target.md",
+    "sha256": "606226cc2fba723553f14b37717abed36a02fbfca68ab2f36902854baa264d89"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-module.md",
+    "format": "markdown",
+    "title": "tsconfig module",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/module.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/module.md",
+    "sha256": "ca13417c05e97fba0b2430d119235dd59cfd82d870c3cf0dbfeae4a19d65ef92"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-moduleResolution.md",
+    "format": "markdown",
+    "title": "tsconfig moduleResolution",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/moduleResolution.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/moduleResolution.md",
+    "sha256": "2c94958b4465fad428d5c00cc469d644beadbf3794745b0ef875f0a76753349e"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-lib.md",
+    "format": "markdown",
+    "title": "tsconfig lib",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/lib.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/lib.md",
+    "sha256": "587395abe5543f5d4cc3cd4b4bd8f4f9e3019f292be0328e1b00de1725fb2b29"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-types.md",
+    "format": "markdown",
+    "title": "tsconfig types",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/types.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/types.md",
+    "sha256": "03140500885a730f38d075540b5a0bb3d7b5f7871e75d1379148ce555890359b"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-allowJs.md",
+    "format": "markdown",
+    "title": "tsconfig allowJs",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/allowJs.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/allowJs.md",
+    "sha256": "50128a176a4eeec8c7857c8726cc6426e444f5f9bfde6eb3e261c84c2d70861d"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-checkJs.md",
+    "format": "markdown",
+    "title": "tsconfig checkJs",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/checkJs.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/checkJs.md",
+    "sha256": "352c83bfe3082de1a80c1964e00bd3ee0d455ad72bf56f9e8f209ddcc724cbd2"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-esModuleInterop.md",
+    "format": "markdown",
+    "title": "tsconfig esModuleInterop",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/esModuleInterop.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/esModuleInterop.md",
+    "sha256": "f0c85f2503a08de983be16f3ac63f40036f351ec57f504769589139feb307621"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-jsx.md",
+    "format": "markdown",
+    "title": "tsconfig jsx",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/jsx.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/jsx.md",
+    "sha256": "726c8a416311887cb7c2c0c899b444b9ed34ad995377eb123a051ee9271eeddb"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-noEmit.md",
+    "format": "markdown",
+    "title": "tsconfig noEmit",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/noEmit.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/noEmit.md",
+    "sha256": "4fb501c52cf0a839b2835b48b1e241a01f2f57e3c482c1233d15559816cdf0ba"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-declaration.md",
+    "format": "markdown",
+    "title": "tsconfig declaration",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/declaration.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/declaration.md",
+    "sha256": "5031edb90e6523ec9895d2214235599d1368d121295ff0900633d59414bc8da8"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-sourceMap.md",
+    "format": "markdown",
+    "title": "tsconfig sourceMap",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/sourceMap.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/sourceMap.md",
+    "sha256": "cb6259bbbd12912a92161c8e8cb214ca390fba34d9c02c873c7a84dad08bbc49"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-exactOptionalPropertyTypes.md",
+    "format": "markdown",
+    "title": "tsconfig exactOptionalPropertyTypes",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/exactOptionalPropertyTypes.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/exactOptionalPropertyTypes.md",
+    "sha256": "b875bd457254db8eaee9dbe3c33bcfdc7755edbedb252bce4469e667ac7720f7"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-noUncheckedIndexedAccess.md",
+    "format": "markdown",
+    "title": "tsconfig noUncheckedIndexedAccess",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/noUncheckedIndexedAccess.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/noUncheckedIndexedAccess.md",
+    "sha256": "8a5008e63611625971396cceb470798c7148eb45bdbbadbe226ec7464dedecda"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-skipLibCheck.md",
+    "format": "markdown",
+    "title": "tsconfig skipLibCheck",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/skipLibCheck.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/skipLibCheck.md",
+    "sha256": "72ca2844dca06a2fd61b4801006b9cf65f60ebab32ea77e9479bec627baeb09e"
+  },
+  {
+    "language": "TypeScript",
+    "file": "typescript-options/tsconfig-resolveJsonModule.md",
+    "format": "markdown",
+    "title": "tsconfig resolveJsonModule",
+    "url": "https://github.com/microsoft/TypeScript-Website/blob/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/resolveJsonModule.md",
+    "download": "https://raw.githubusercontent.com/microsoft/TypeScript-Website/4d5141c3fdf9c241ee2f1a8cf9042c7334778924/packages/tsconfig-reference/copy/en/options/resolveJsonModule.md",
+    "sha256": "752ddb728db53aa213e0581b252017e640cc7133920fea6d7d96ec0e5056754e"
+  }
+]
